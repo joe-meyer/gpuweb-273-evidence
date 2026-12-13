@@ -34,3 +34,9 @@ This repository holds that investigation and the data behind it.
 - **Reach** figures come from community databases (vulkan.gpuinfo.org, and d3d12infodb.boolka.dev weighted by the Steam Hardware Survey). They count device reports, not users, and the live pages drift. The dated files here record what was read and when.
 - **Benchmarks** cover three GPUs from two vendors and one workload, big-integer arithmetic. Nothing here measures the 8- and 16-bit use cases (memory footprint, ML, media).
 - **Intel and AMD Macs:** the Metal spec and two implementations point to 64-bit support from MSL 2.3 on, but nobody here has run a correctness test on one.
+
+## License
+
+[CC0 1.0](LICENSE): public domain, to the extent the law allows. Use any of it for anything, without asking or crediting.
+
+Two exceptions. Quotations from other people's work (specifications, issue comments, source code) stay with their authors; every one is linked to its source. The copy of the benchmark in `benchmarks/wgsl-carry-bench/` keeps the MIT licence of [its own repository](https://github.com/joe-meyer/wgsl-carry-bench).
