@@ -39,4 +39,4 @@ This repository holds that investigation and the data behind it.
 
 [CC0 1.0](LICENSE): public domain, to the extent the law allows. Use any of it for anything, without asking or crediting.
 
-Two exceptions. Quotations from other people's work (specifications, issue comments, source code) stay with their authors; every one is linked to its source. The copy of the benchmark in `benchmarks/wgsl-carry-bench/` keeps the MIT licence of [its own repository](https://github.com/joe-meyer/wgsl-carry-bench).
+One exception: quotations from other people's work (specifications, issue comments, source code) stay with their authors; every one is linked to its source.
