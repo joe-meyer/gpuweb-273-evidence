@@ -1,0 +1,169 @@
+{
+ "fetched": "2026-12-13",
+ "coverage_percent": {
+  "recent": {
+   "shaderInt64": {
+    "all": 68.58,
+    "windows": 95.47,
+    "linux": 94.7,
+    "android": 52.56,
+    "macos": 98.68,
+    "ios": 100.0
+   },
+   "shaderInt16": {
+    "all": 96.77,
+    "windows": 89.43,
+    "linux": 95.62,
+    "android": 99.66,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storageBuffer16BitAccess": {
+    "all": 97.1,
+    "windows": 97.32,
+    "linux": 96.93,
+    "android": 97.03,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "uniformAndStorageBuffer16BitAccess": {
+    "all": 76.48,
+    "windows": 95.05,
+    "linux": 93.63,
+    "android": 59.91,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storagePushConstant16": {
+    "all": 69.19,
+    "windows": 75.67,
+    "linux": 92.22,
+    "android": 56.06,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "shaderInt8": {
+    "all": 98.97,
+    "windows": 98.76,
+    "linux": 96.93,
+    "android": 99.89,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storageBuffer8BitAccess": {
+    "all": 96.13,
+    "windows": 96.91,
+    "linux": 95.99,
+    "android": 95.81,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "uniformAndStorageBuffer8BitAccess": {
+    "all": 75.74,
+    "windows": 94.43,
+    "linux": 93.63,
+    "android": 58.81,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "shaderBufferInt64Atomics": {
+    "all": 73.8,
+    "windows": 87.84,
+    "linux": 89.62,
+    "android": 68.17,
+    "macos": 22.67,
+    "ios": 0.0
+   },
+   "shaderSharedInt64Atomics": {
+    "all": 56.83,
+    "windows": 80.21,
+    "linux": 75.71,
+    "android": 45.93,
+    "macos": 22.67,
+    "ios": 0.0
+   }
+  },
+  "historic": {
+   "shaderInt64": {
+    "all": 57.9,
+    "windows": 95.42,
+    "linux": 95.58,
+    "android": 35.08,
+    "macos": 95.56,
+    "ios": 94.74
+   },
+   "shaderInt16": {
+    "all": 87.18,
+    "windows": 76.78,
+    "linux": 75.8,
+    "android": 93.82,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storageBuffer16BitAccess": {
+    "all": 96.55,
+    "windows": 98.4,
+    "linux": 98.04,
+    "android": 94.37,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "uniformAndStorageBuffer16BitAccess": {
+    "all": 79.1,
+    "windows": 94.89,
+    "linux": 96.37,
+    "android": 57.78,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storagePushConstant16": {
+    "all": 67.17,
+    "windows": 64.06,
+    "linux": 87.33,
+    "android": 54.47,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "shaderInt8": {
+    "all": 96.85,
+    "windows": 98.9,
+    "linux": 96.86,
+    "android": 95.42,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "storageBuffer8BitAccess": {
+    "all": 94.77,
+    "windows": 97.1,
+    "linux": 97.45,
+    "android": 91.28,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "uniformAndStorageBuffer8BitAccess": {
+    "all": 78.61,
+    "windows": 94.39,
+    "linux": 96.37,
+    "android": 57.02,
+    "macos": 100.0,
+    "ios": 100.0
+   },
+   "shaderBufferInt64Atomics": {
+    "all": 73.35,
+    "windows": 87.89,
+    "linux": 89.29,
+    "android": 60.63,
+    "macos": 18.94,
+    "ios": 0.0
+   },
+   "shaderSharedInt64Atomics": {
+    "all": 59.71,
+    "windows": 81.68,
+    "linux": 79.86,
+    "android": 40.72,
+    "macos": 18.94,
+    "ios": 0.0
+   }
+  }
+ }
+}

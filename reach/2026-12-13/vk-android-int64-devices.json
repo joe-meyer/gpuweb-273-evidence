@@ -1,0 +1,10871 @@
+{
+"source": "vulkan.gpuinfo.org device lists for shaderInt64, platform=android, age=recent (1y), fetched 2026-12-13 via the site's own listing pages",
+"yes": [
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-12-12",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2026-12-12",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6267915",
+"date": "2026-12-12",
+"api": "1.3.216"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.56",
+"date": "2026-12-11",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.7",
+"date": "2026-12-11",
+"api": "1.4.351"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-12-11",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-12-10",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-12-10",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM)  X1-85",
+"vendor": "Qualcomm",
+"driver": "512.886.6",
+"date": "2026-12-10",
+"api": "1.4.295"
+},
+{
+"gpu": "Intel(R) Graphics (PTL)",
+"vendor": "INTEL",
+"driver": "26.1.3",
+"date": "2026-12-10",
+"api": "1.4.348"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-12-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-09",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "25.0.0",
+"date": "2026-12-09",
+"api": "1.3.283"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.14",
+"date": "2026-12-08",
+"api": "1.4.351"
+},
+{
+"gpu": "PanVK-G77 MC9",
+"vendor": "ARM",
+"driver": "26.99.99",
+"date": "2026-12-08",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-12-08",
+"api": "1.3.247"
+},
+{
+"gpu": "Turnip Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-12-07",
+"api": "1.3.368"
+},
+{
+"gpu": "Turnip Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-12-07",
+"api": "1.3.368"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-12-07",
+"api": "1.3.315"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-06",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.37",
+"date": "2026-12-05",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-05",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-12-05",
+"api": "1.3.303"
+},
+{
+"gpu": "Turnip Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "26.2.99",
+"date": "2026-12-05",
+"api": "1.4.359"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-12-04",
+"api": "1.3.225"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-12-03",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-12-03",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-12-03",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-12-01",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno 7c+ Gen 3",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-12-01",
+"api": "1.3.368"
+},
+{
+"gpu": "Intel(R) Graphics (ADL GT2)",
+"vendor": "INTEL",
+"driver": "24.0.8",
+"date": "2026-12-01",
+"api": "1.3.274"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-30",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.7",
+"date": "2026-11-30",
+"api": "1.4.351"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-11-29",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-29",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-11-28",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.886.6",
+"date": "2026-11-27",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-26",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "5425693",
+"date": "2026-11-25",
+"api": "1.1.100"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "19.1.0",
+"date": "2026-11-25",
+"api": "1.3.283"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "26.3.1",
+"date": "2026-11-24",
+"api": "1.3.363"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-24",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-23",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-23",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-23",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-22",
+"api": "1.3.283"
+},
+{
+"gpu": "Mali-G610 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-22",
+"api": "1.3.305"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.49",
+"date": "2026-11-21",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.837.9",
+"date": "2026-11-20",
+"api": "1.3.295"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-11-20",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-20",
+"api": "1.3.315"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-11-20",
+"api": "1.1.170"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-19",
+"api": "1.3.315"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-19",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-19",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-17",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-17",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-11-17",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2026-11-17",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.76",
+"date": "2026-11-17",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-17",
+"api": "1.3.278"
+},
+{
+"gpu": "Turnip Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "26.3.0",
+"date": "2026-11-17",
+"api": "1.4.363"
+},
+{
+"gpu": "Turnip Adreno (TM) 508",
+"vendor": "Qualcomm",
+"driver": "26.3.0",
+"date": "2026-11-17",
+"api": "1.4.363"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-16",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-11-16",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-15",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-15",
+"api": "1.3.315"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-11-15",
+"api": "1.1.170"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC12",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-11-14",
+"api": "1.4.349"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-11-14",
+"api": "1.3.225"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-11-13",
+"api": "1.4.343"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-13",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-12",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-12",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-11",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.49",
+"date": "2026-11-11",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-11",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "26.0.8",
+"date": "2026-11-10",
+"api": "1.4.335"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-10",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.52",
+"date": "2026-11-09",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-11-08",
+"api": "1.4.343"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Turnip Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-11-07",
+"api": "1.4.363"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-11-07",
+"api": "1.3.225"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-11-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-07",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-07",
+"api": "1.3.283"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-06",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-06",
+"api": "1.3.278"
+},
+{
+"gpu": "Turnip Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-11-06",
+"api": "1.4.366"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-06",
+"api": "1.3.278"
+},
+{
+"gpu": "Samsung Xclipse 950",
+"vendor": "Samsung",
+"driver": "25.1.866",
+"date": "2026-11-06",
+"api": "1.3.304"
+},
+{
+"gpu": "PowerVR Rogue GM9446",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-11-05",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-11-05",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-05",
+"api": "1.3.278"
+},
+{
+"gpu": "Samsung Xclipse 540",
+"vendor": "Samsung",
+"driver": "24.0.560",
+"date": "2026-11-05",
+"api": "1.3.279"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-04",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-11-04",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-03",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-11-02",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-11-02",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-11-01",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-11-01",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.46",
+"date": "2026-10-31",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.805.1",
+"date": "2026-10-31",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-10-31",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.72",
+"date": "2026-10-31",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-10-30",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G720 MC8",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-30",
+"api": "1.3.278"
+},
+{
+"gpu": "Turnip Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "26.2.3",
+"date": "2026-10-28",
+"api": "1.4.354"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-10-28",
+"api": "1.1.170"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-10-28",
+"api": "1.3.305"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-10-28",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-10-27",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-10-26",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-10-26",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-10-25",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-10-25",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-10-25",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2026-10-25",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-10-24",
+"api": "1.4.363"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2026-10-24",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-10-22",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-22",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-10-22",
+"api": "1.4.295"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-10-22",
+"api": "1.3.363"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.52",
+"date": "2026-10-21",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR Rogue GM9446",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-10-21",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-10-20",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2026-10-20",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "26.2.3",
+"date": "2026-10-20",
+"api": "1.3.354"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.9",
+"date": "2026-10-19",
+"api": "1.4.351"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-10-19",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-10-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.9",
+"date": "2026-10-18",
+"api": "1.4.351"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-10-16",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.33",
+"date": "2026-10-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-10-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-10-14",
+"api": "1.3.225"
+},
+{
+"gpu": "Mali-G720 MC8",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-13",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-13",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-10-13",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-10-12",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.74",
+"date": "2026-10-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "42.0.0",
+"date": "2026-10-11",
+"api": "1.1.231"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC12",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-10-09",
+"api": "1.4.349"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-09",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-08",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-10-06",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-10-01",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC12",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-09-30",
+"api": "1.4.349"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC12",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-09-30",
+"api": "1.4.349"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-30",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 850",
+"vendor": "Qualcomm",
+"driver": "512.891.7",
+"date": "2026-09-30",
+"api": "1.4.351"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-29",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-09-28",
+"api": "1.3.315"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-09-27",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "26.0.1",
+"date": "2026-09-27",
+"api": "1.4.335"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-09-26",
+"api": "1.3.303"
+},
+{
+"gpu": "Turnip Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "26.2.3",
+"date": "2026-09-26",
+"api": "1.3.354"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-09-26",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "24.2.0",
+"date": "2026-09-25",
+"api": "1.3.0"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-09-25",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-09-25",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.46",
+"date": "2026-09-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-09-24",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-24",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-09-23",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-09-23",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-22",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-22",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-21",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-21",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-09-21",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G925-Immortalis MC11",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-21",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.863.1",
+"date": "2026-09-20",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "25.0.0",
+"date": "2026-09-18",
+"api": "1.3.283"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "48.0.0",
+"date": "2026-09-18",
+"api": "1.3.269"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-09-17",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR B-Series BXM-4-64 MC2",
+"vendor": "ImgTec",
+"driver": "6554834",
+"date": "2026-09-17",
+"api": "1.1.270"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-09-16",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-09-16",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-09-16",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-09-16",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-09-16",
+"api": "1.4.295"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-09-15",
+"api": "1.3.279"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-09-12",
+"api": "1.1.260"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-09-12",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC16",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-09-11",
+"api": "1.4.345"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "NVIDIA",
+"driver": "616.92.0.0",
+"date": "2026-09-10",
+"api": "1.3.0"
+},
+{
+"gpu": "Mali-G2-Ultra-NX MC16",
+"vendor": "ARM",
+"driver": "56.0.0",
+"date": "2026-09-10",
+"api": "1.4.345"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.61",
+"date": "2026-09-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-09",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR C-Series CXTP-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6908880",
+"date": "2026-09-09",
+"api": "1.4.317"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.819.1",
+"date": "2026-09-09",
+"api": "1.1.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-09-06",
+"api": "1.3.225"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-09-05",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-09-04",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-09-02",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-09-02",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2026-09-01",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-31",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "26.2.99",
+"date": "2026-08-30",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-28",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-28",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "26.0.1",
+"date": "2026-08-27",
+"api": "1.4.335"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-26",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-08-26",
+"api": "1.3.231"
+},
+{
+"gpu": "Intel(R) Graphics (LNL)",
+"vendor": "INTEL",
+"driver": "25.2.0",
+"date": "2026-08-25",
+"api": "1.3.318"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-08-24",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-23",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-08-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 751",
+"vendor": "AMD",
+"driver": "2.0.395",
+"date": "2026-08-22",
+"api": "1.3.0"
+},
+{
+"gpu": "Mali-G610 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-08-21",
+"api": "1.3.305"
+},
+{
+"gpu": "PowerVR C-Series CXTP-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6908880",
+"date": "2026-08-21",
+"api": "1.4.317"
+},
+{
+"gpu": "PowerVR C-Series CXTP-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6908880",
+"date": "2026-08-21",
+"api": "1.4.317"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-19",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-08-19",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.74",
+"date": "2026-08-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-17",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-16",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-08-15",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.37",
+"date": "2026-08-15",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-15",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-08-15",
+"api": "1.3.277"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-08-15",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-15",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "42.0.0",
+"date": "2026-08-14",
+"api": "1.1.231"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.37",
+"date": "2026-08-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Turnip Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "26.1.1",
+"date": "2026-08-14",
+"api": "1.3.348"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.50",
+"date": "2026-08-12",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-08-11",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-08-11",
+"api": "1.3.225"
+},
+{
+"gpu": "Samsung Xclipse 540",
+"vendor": "Samsung",
+"driver": "24.0.560",
+"date": "2026-08-11",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-08-11",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-11",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-11",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 722",
+"vendor": "Qualcomm",
+"driver": "512.800.69",
+"date": "2026-08-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-08-11",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.3.0",
+"date": "2026-08-11",
+"api": "1.4.343"
+},
+{
+"gpu": "Virtio-GPU Venus (AMD Radeon Graphics (RADV RAPHAEL_MENDOCINO))",
+"vendor": "AMD",
+"driver": "24.2.8",
+"date": "2026-08-11",
+"api": "1.3.269"
+},
+{
+"gpu": "Mali-G720 MC8",
+"vendor": "ARM",
+"driver": "26.2.99",
+"date": "2026-08-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-08-10",
+"api": "1.3.279"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6267915",
+"date": "2026-08-10",
+"api": "1.3.216"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-08-09",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-09",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.837.9",
+"date": "2026-08-09",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "26.2.99",
+"date": "2026-08-09",
+"api": "1.4.295"
+},
+{
+"gpu": "Intel(R) HD Graphics 620 (KBL GT2)",
+"vendor": "INTEL",
+"driver": "26.0.5",
+"date": "2026-08-08",
+"api": "1.4.335"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.863.1",
+"date": "2026-08-08",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-08-08",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GM9446",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-08-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.74",
+"date": "2026-08-07",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-08-07",
+"api": "1.3.315"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.35",
+"date": "2026-08-07",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-08-06",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-08-05",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.44",
+"date": "2026-08-04",
+"api": "1.3.351"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2026-08-04",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "26.1.4",
+"date": "2026-08-02",
+"api": "1.3.354"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-08-02",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-08-02",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 722",
+"vendor": "Qualcomm",
+"driver": "512.800.69",
+"date": "2026-08-01",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.74",
+"date": "2026-07-31",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "26.2.99",
+"date": "2026-07-29",
+"api": "1.3.354"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-07-29",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM)  X1-85",
+"vendor": "Qualcomm",
+"driver": "512.884.0",
+"date": "2026-07-27",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR B-Series BXM-4-64 MC1",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-07-26",
+"api": "1.3.277"
+},
+{
+"gpu": "Adreno (TM) 722",
+"vendor": "Qualcomm",
+"driver": "512.800.74",
+"date": "2026-07-25",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-07-25",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-07-24",
+"api": "1.3.128"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "INTEL",
+"driver": "0.405.2986",
+"date": "2026-07-24",
+"api": "1.1.0"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-07-23",
+"api": "1.1.131"
+},
+{
+"gpu": "NVIDIA GeForce RTX 2070",
+"vendor": "NVIDIA",
+"driver": "595.97.0.0",
+"date": "2026-07-23",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.25",
+"date": "2026-07-22",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-07-22",
+"api": "1.1.131"
+},
+{
+"gpu": "Samsung Xclipse 530",
+"vendor": "Samsung",
+"driver": "24.0.533",
+"date": "2026-07-22",
+"api": "1.3.279"
+},
+{
+"gpu": "Samsung Xclipse 530",
+"vendor": "Samsung",
+"driver": "24.0.539",
+"date": "2026-07-21",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.36",
+"date": "2026-07-21",
+"api": "1.4.295"
+},
+{
+"gpu": "Virtio-GPU Venus (NVIDIA GeForce RTX 5060 Ti)",
+"vendor": "NVIDIA",
+"driver": "26.0.65.35",
+"date": "2026-07-20",
+"api": "1.3.341"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-07-19",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.38",
+"date": "2026-07-19",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-19",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2026-07-18",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-17",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-16",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-15",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-13",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.72",
+"date": "2026-07-12",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-07-11",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-07-11",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-07-11",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-07-09",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-08",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-07",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-07-06",
+"api": "1.1.170"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-07-06",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-07-06",
+"api": "1.3.284"
+},
+{
+"gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+"vendor": "NVIDIA",
+"driver": "610.47.0.0",
+"date": "2026-07-06",
+"api": "1.3.0"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.38",
+"date": "2026-07-05",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-07-03",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-07-03",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.762.10",
+"date": "2026-07-02",
+"api": "1.3.128"
+},
+{
+"gpu": "Virtio-GPU GFXStream (Apple M1 Pro (G13S C0))",
+"vendor": "Mesa",
+"driver": "24.2.0",
+"date": "2026-07-02",
+"api": "1.4.341"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-07-01",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.20",
+"date": "2026-06-30",
+"api": "1.4.295"
+},
+{
+"gpu": "Goldfish GFXStream (llvmpipe (LLVM 21.1.4, 128 bits))",
+"vendor": "Mesa",
+"driver": "26.1.99",
+"date": "2026-06-30",
+"api": "1.3.0"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "INTEL",
+"driver": "0.405.1426",
+"date": "2026-06-30",
+"api": "1.3.0"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "26.2.99",
+"date": "2026-06-29",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-29",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-28",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-06-27",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-06-26",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G1-Ultra MC11",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-26",
+"api": "1.3.305"
+},
+{
+"gpu": "Samsung Xclipse 950",
+"vendor": "Samsung",
+"driver": "24.0.542",
+"date": "2026-06-25",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.1",
+"date": "2026-06-24",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-06-24",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-06-23",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2026-06-23",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-06-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-22",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-06-22",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-06-22",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-06-20",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-20",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.72",
+"date": "2026-06-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-06-19",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-06-18",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-17",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-17",
+"api": "1.3.305"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-06-17",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.837.7",
+"date": "2026-06-16",
+"api": "1.3.295"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-06-16",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-15",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-06-15",
+"api": "1.3.303"
+},
+{
+"gpu": "Turnip Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "26.1.1",
+"date": "2026-06-15",
+"api": "1.3.348"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-06-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "41.0.0",
+"date": "2026-06-14",
+"api": "1.3.225"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-14",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "42.0.0",
+"date": "2026-06-13",
+"api": "1.1.231"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-13",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-06-12",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6133109",
+"date": "2026-06-12",
+"api": "1.1.170"
+},
+{
+"gpu": "NVIDIA Tegra X1 (nvgpu)",
+"vendor": "NVIDIA",
+"driver": "495.0.0.0",
+"date": "2026-06-12",
+"api": "1.1.178"
+},
+{
+"gpu": "Apple M1 (G13G B1)",
+"vendor": "Mesa",
+"driver": "25.3.3",
+"date": "2026-06-11",
+"api": "1.4.328"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "26.0.3",
+"date": "2026-06-10",
+"api": "1.3.335"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-06-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-06-10",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-06-09",
+"api": "1.3.277"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-06-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Samsung Xclipse 530",
+"vendor": "Samsung",
+"driver": "24.0.539",
+"date": "2026-06-06",
+"api": "1.3.279"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "26.1.99",
+"date": "2026-06-06",
+"api": "1.3.348"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-06-04",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-06-02",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.25",
+"date": "2026-06-02",
+"api": "1.4.295"
+},
+{
+"gpu": "Samsung Xclipse 550",
+"vendor": "Samsung",
+"driver": "25.3.21",
+"date": "2026-06-02",
+"api": "1.4.304"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.545",
+"date": "2026-06-02",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-06-01",
+"api": "1.3.284"
+},
+{
+"gpu": "Samsung Xclipse 530",
+"vendor": "Samsung",
+"driver": "24.0.533",
+"date": "2026-06-01",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.72",
+"date": "2026-06-01",
+"api": "1.3.284"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "NVIDIA",
+"driver": "596.21.0.0",
+"date": "2026-06-01",
+"api": "1.1.0"
+},
+{
+"gpu": "Apple M1 (G13G B1)",
+"vendor": "Mesa",
+"driver": "26.0.7",
+"date": "2026-05-30",
+"api": "1.4.335"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-30",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-05-29",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-29",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-29",
+"api": "1.1.131"
+},
+{
+"gpu": "Turnip Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "26.0.3",
+"date": "2026-05-28",
+"api": "1.3.335"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-05-28",
+"api": "1.3.128"
+},
+{
+"gpu": "Samsung Xclipse 920",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-05-27",
+"api": "1.3.279"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-05-27",
+"api": "1.3.279"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-27",
+"api": "1.1.131"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-27",
+"api": "1.1.131"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-05-26",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.53",
+"date": "2026-05-25",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-05-25",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-05-22",
+"api": "1.3.277"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-05-22",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-05-22",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-05-21",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-05-21",
+"api": "1.3.128"
+},
+{
+"gpu": "Samsung Xclipse 540",
+"vendor": "Samsung",
+"driver": "24.0.560",
+"date": "2026-05-21",
+"api": "1.3.279"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-05-19",
+"api": "1.3.279"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-05-19",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.29",
+"date": "2026-05-18",
+"api": "1.3.351"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-17",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-16",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-05-16",
+"api": "1.1.170"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "NVIDIA",
+"driver": "561.9.0.0",
+"date": "2026-05-16",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.55",
+"date": "2026-05-16",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-05-13",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-05-13",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2026-05-13",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-05-12",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-05-12",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2026-05-12",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2026-05-12",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-05-11",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-05-10",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-10",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-05-09",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-05-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-08",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GM9446",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-08",
+"api": "1.1.131"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "NVIDIA",
+"driver": "517.0.0.0",
+"date": "2026-05-07",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-05-06",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-05-06",
+"api": "1.1.170"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-06",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.34",
+"date": "2026-05-03",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-05-03",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-05-03",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.67",
+"date": "2026-05-02",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-01",
+"api": "1.3.278"
+},
+{
+"gpu": "Turnip Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "25.99.99",
+"date": "2026-05-01",
+"api": "1.3.328"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-05-01",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G925-Immortalis MC11",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-05-01",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-29",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-29",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR B-Series BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6715691",
+"date": "2026-04-29",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-27",
+"api": "1.3.278"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-04-27",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.49",
+"date": "2026-04-26",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-04-26",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-04-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-25",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-04-23",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.27",
+"date": "2026-04-22",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-21",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-04-21",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-04-19",
+"api": "1.3.315"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-19",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-19",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-18",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-18",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-17",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-04-16",
+"api": "1.3.225"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6267915",
+"date": "2026-04-16",
+"api": "1.3.216"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-04-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-04-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-13",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2026-04-13",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-04-12",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-12",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-12",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-12",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-11",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-11",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.60",
+"date": "2026-04-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2026-04-10",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-04-10",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2026-04-10",
+"api": "1.3.305"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-04-10",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-04-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "54.1.0",
+"date": "2026-04-09",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-09",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.58",
+"date": "2026-04-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-04-09",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.42",
+"date": "2026-04-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2026-04-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.60",
+"date": "2026-04-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-09",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.44",
+"date": "2026-04-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-08",
+"api": "1.3.247"
+},
+{
+"gpu": "Samsung Xclipse 530",
+"vendor": "Samsung",
+"driver": "24.0.545",
+"date": "2026-04-08",
+"api": "1.3.279"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-08",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-04-08",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-04-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-08",
+"api": "1.3.283"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-08",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-08",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.42",
+"date": "2026-04-08",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.67",
+"date": "2026-04-08",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.44",
+"date": "2026-04-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-04-07",
+"api": "1.4.295"
+},
+{
+"gpu": "PowerVR B-Series BXM-4-64 MC1",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-04-07",
+"api": "1.3.277"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.819.1",
+"date": "2026-04-06",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-04-06",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-04-06",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-04-02",
+"api": "1.3.305"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-04-01",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2026-04-01",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-30",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-03-30",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-03-29",
+"api": "1.1.170"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-28",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-27",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "51.0.0",
+"date": "2026-03-26",
+"api": "1.3.283"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-03-26",
+"api": "1.4.295"
+},
+{
+"gpu": "Samsung Xclipse 960",
+"vendor": "Samsung",
+"driver": "25.2.39",
+"date": "2026-03-25",
+"api": "1.4.304"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-03-25",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-03-24",
+"api": "1.3.277"
+},
+{
+"gpu": "AMD Unknown (RADV STONEY)",
+"vendor": "AMD",
+"driver": "23.0.2",
+"date": "2026-03-24",
+"api": "1.1.238"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-23",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-03-22",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.1",
+"date": "2026-03-22",
+"api": "1.4.295"
+},
+{
+"gpu": "Samsung Xclipse 540",
+"vendor": "Samsung",
+"driver": "24.0.458",
+"date": "2026-03-22",
+"api": "1.3.279"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-21",
+"api": "1.1.131"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-21",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-03-20",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno 7c+ Gen 3",
+"vendor": "Qualcomm",
+"driver": "26.0.99",
+"date": "2026-03-18",
+"api": "1.3.340"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.545",
+"date": "2026-03-18",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.51",
+"date": "2026-03-18",
+"api": "1.3.284"
+},
+{
+"gpu": "Goldfish GFXStream (NVIDIA GeForce RTX 3080 Laptop GPU)",
+"vendor": "NVIDIA",
+"driver": "24.0.128.0",
+"date": "2026-03-17",
+"api": "1.3.0"
+},
+{
+"gpu": "PurpleVK-public Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "26.0.99",
+"date": "2026-03-17",
+"api": "1.3.344"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.849.0",
+"date": "2026-03-17",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "0.404.2121",
+"date": "2026-03-16",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-03-15",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-15",
+"api": "1.3.278"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-15",
+"api": "1.1.131"
+},
+{
+"gpu": "Samsung Xclipse 540",
+"vendor": "Samsung",
+"driver": "24.0.469",
+"date": "2026-03-14",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-03-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-13",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-13",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-13",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-03-12",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-03-12",
+"api": "1.1.170"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-03-12",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-03-11",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2026-03-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-10",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR D-Series DXT-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6908880",
+"date": "2026-03-10",
+"api": "1.4.317"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-03-10",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-03-10",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.30",
+"date": "2026-03-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-03-09",
+"api": "1.4.295"
+},
+{
+"gpu": "PurpleVK-public Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "26.0.99",
+"date": "2026-03-09",
+"api": "1.4.344"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-03-09",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.71",
+"date": "2026-03-08",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-03-07",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-07",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC5",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-06",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-03-06",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-06",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-05",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2026-03-05",
+"api": "1.4.305"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2026-03-04",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-03-04",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.51",
+"date": "2026-03-04",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR D-Series DXT-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6794074",
+"date": "2026-03-04",
+"api": "1.4.303"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-03-03",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-03-03",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-03-03",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.31",
+"date": "2026-03-02",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-03-02",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.60",
+"date": "2026-03-01",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-03-01",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-02-28",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-02-28",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-02-28",
+"api": "1.3.283"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-02-28",
+"api": "1.3.305"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2026-02-27",
+"api": "1.1.295"
+},
+{
+"gpu": "Samsung Xclipse 960",
+"vendor": "Samsung",
+"driver": "25.2.30",
+"date": "2026-02-27",
+"api": "1.4.304"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-02-26",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-02-26",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2026-02-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-02-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-02-24",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "25.3.6",
+"date": "2026-02-24",
+"api": "1.3.328"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "42.0.0",
+"date": "2026-02-24",
+"api": "1.1.231"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-02-24",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-02-23",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-02-23",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6516028",
+"date": "2026-02-23",
+"api": "1.3.246"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2026-02-23",
+"api": "1.1.170"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-02-22",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-02-22",
+"api": "1.3.247"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6267915",
+"date": "2026-02-21",
+"api": "1.3.216"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6516028",
+"date": "2026-02-21",
+"api": "1.3.246"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-02-21",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-02-21",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-02-21",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.28",
+"date": "2026-02-20",
+"api": "1.3.128"
+},
+{
+"gpu": "Virtio-GPU Venus (Intel(R) UHD Graphics 600 (GLK 2))",
+"vendor": "INTEL",
+"driver": "24.2.8",
+"date": "2026-02-20",
+"api": "1.3.269"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-02-19",
+"api": "1.3.277"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "AMD",
+"driver": "2.0.353",
+"date": "2026-02-19",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno 7c+ Gen 3",
+"vendor": "Qualcomm",
+"driver": "25.3.0",
+"date": "2026-02-19",
+"api": "1.3.328"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-02-18",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-02-18",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2026-02-16",
+"api": "1.4.305"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.31",
+"date": "2026-02-16",
+"api": "1.3.128"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2026-02-16",
+"api": "1.3.279"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.3.0",
+"date": "2026-02-15",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.3.0",
+"date": "2026-02-14",
+"api": "1.4.305"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2026-02-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-02-13",
+"api": "1.3.295"
+},
+{
+"gpu": "Turnip Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "25.1.2",
+"date": "2026-02-13",
+"api": "1.3.311"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-02-12",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-02-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-02-09",
+"api": "1.1.231"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-02-09",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-02-07",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-02-06",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-02-05",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-02-05",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.51",
+"date": "2026-02-04",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.48",
+"date": "2026-02-04",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6267915",
+"date": "2026-02-04",
+"api": "1.3.216"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-02-02",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-02-01",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-02-01",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-01-31",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-01-31",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-01-30",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-01-30",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "15.0.0",
+"date": "2026-01-29",
+"api": "1.3.231"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "26.2.99",
+"date": "2026-01-29",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.762.10",
+"date": "2026-01-28",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.39",
+"date": "2026-01-28",
+"api": "1.3.284"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-01-27",
+"api": "1.1.131"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-01-27",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-26",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-01-26",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-01-26",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-01-25",
+"api": "1.3.278"
+},
+{
+"gpu": "Virtio-GPU Venus (Mali-G57)",
+"vendor": "ARM",
+"driver": "24.2.8",
+"date": "2026-01-25",
+"api": "1.3.269"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-01-25",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G610",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-01-24",
+"api": "1.1.231"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-24",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2026-01-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "51.0.0",
+"date": "2026-01-23",
+"api": "1.3.288"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2026-01-23",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-22",
+"api": "1.3.247"
+},
+{
+"gpu": "Intel(R) UHD Graphics (TGL GT2)",
+"vendor": "INTEL",
+"driver": "25.1.6",
+"date": "2026-01-22",
+"api": "1.3.311"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-01-22",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.35",
+"date": "2026-01-21",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.14",
+"date": "2026-01-21",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.31",
+"date": "2026-01-21",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8300",
+"vendor": "ImgTec",
+"driver": "6643903",
+"date": "2026-01-21",
+"api": "1.3.277"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-01-20",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-01-20",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.55",
+"date": "2026-01-20",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-19",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.59",
+"date": "2026-01-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-19",
+"api": "1.3.305"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "6070602",
+"date": "2026-01-19",
+"api": "1.1.170"
+},
+{
+"gpu": "NVIDIA GeForce GTX 950 (NVK GM206)",
+"vendor": "NVIDIA",
+"driver": "25.24.193.35",
+"date": "2026-01-18",
+"api": "1.1.340"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-01-18",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.36",
+"date": "2026-01-18",
+"api": "1.3.284"
+},
+{
+"gpu": "Samsung Xclipse 920",
+"vendor": "Samsung",
+"driver": "24.0.545",
+"date": "2026-01-17",
+"api": "1.3.279"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.762.10",
+"date": "2026-01-17",
+"api": "1.3.128"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "25.2.99",
+"date": "2026-01-17",
+"api": "1.3.328"
+},
+{
+"gpu": "Turnip Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "25.3.1",
+"date": "2026-01-17",
+"api": "1.0.328"
+},
+{
+"gpu": "Adreno (TM) 829",
+"vendor": "Qualcomm",
+"driver": "512.842.21",
+"date": "2026-01-16",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2026-01-16",
+"api": "1.3.351"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-01-16",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G710",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-15",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-15",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-15",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G615 MC5",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-14",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.103",
+"date": "2026-01-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.744.19",
+"date": "2026-01-13",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5425693",
+"date": "2026-01-13",
+"api": "1.1.100"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.784.0",
+"date": "2026-01-11",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "25.3.3",
+"date": "2026-01-10",
+"api": "1.3.328"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-01-10",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.63",
+"date": "2026-01-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.3",
+"date": "2026-01-09",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.59",
+"date": "2026-01-09",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "26.2.0",
+"date": "2026-01-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-01-08",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 22",
+"vendor": "Qualcomm",
+"driver": "512.762.31",
+"date": "2026-01-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2026-01-08",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2026-01-07",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-06",
+"api": "1.3.303"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2026-01-05",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-04",
+"api": "1.3.303"
+},
+{
+"gpu": "PowerVR Rogue GE8320",
+"vendor": "ImgTec",
+"driver": "5776728",
+"date": "2026-01-03",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-03",
+"api": "1.3.315"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2026-01-03",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G615 MC6",
+"vendor": "ARM",
+"driver": "26.2.99",
+"date": "2026-01-03",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2026-01-02",
+"api": "1.4.303"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2026-01-01",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "2.0.279",
+"date": "2026-01-01",
+"api": "1.1.0"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2026-01-01",
+"api": "1.3.247"
+},
+{
+"gpu": "Adreno X1-85",
+"vendor": "Qualcomm",
+"driver": "25.1.6",
+"date": "2026-01-01",
+"api": "1.4.311"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2025-12-31",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G925-Immortalis",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-31",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2025-12-30",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.42",
+"date": "2025-12-30",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.2",
+"date": "2025-12-30",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G1-Ultra MC12",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-30",
+"api": "1.3.305"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.35",
+"date": "2025-12-29",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2025-12-29",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G720 MC7",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-28",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-28",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-28",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G925-Immortalis MC12",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-27",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.19",
+"date": "2025-12-27",
+"api": "1.4.295"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.36",
+"date": "2025-12-27",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR Rogue GE8322",
+"vendor": "ImgTec",
+"driver": "6133109",
+"date": "2025-12-27",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.21",
+"date": "2025-12-26",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-26",
+"api": "1.3.315"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "26.0.99",
+"date": "2025-12-26",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2025-12-26",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.43",
+"date": "2025-12-26",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2025-12-25",
+"api": "1.3.295"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-25",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "53.0.0",
+"date": "2025-12-25",
+"api": "1.3.296"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.64",
+"date": "2025-12-24",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.48",
+"date": "2025-12-24",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G710",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-24",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G720-Immortalis MC12",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2025-12-23",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-23",
+"api": "1.3.303"
+},
+{
+"gpu": "Mali-G710",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2025-12-23",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "40.0.0",
+"date": "2025-12-22",
+"api": "1.3.225"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.59",
+"date": "2025-12-22",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G710",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-22",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G615 MC2",
+"vendor": "ARM",
+"driver": "44.1.0",
+"date": "2025-12-22",
+"api": "1.3.247"
+},
+{
+"gpu": "Mali-G720 MC8",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-22",
+"api": "1.3.278"
+},
+{
+"gpu": "Adreno (TM) 810",
+"vendor": "Qualcomm",
+"driver": "512.800.46",
+"date": "2025-12-22",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.19",
+"date": "2025-12-22",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.40",
+"date": "2025-12-21",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-21",
+"api": "1.4.305"
+},
+{
+"gpu": "NVIDIA Tegra X1 (rev B) (nvgpu)",
+"vendor": "NVIDIA",
+"driver": "495.0.0.0",
+"date": "2025-12-21",
+"api": "1.1.178"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "54.1.0",
+"date": "2025-12-21",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.39",
+"date": "2025-12-20",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.800.48",
+"date": "2025-12-20",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2025-12-19",
+"api": "1.3.295"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.762.41",
+"date": "2025-12-19",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.57",
+"date": "2025-12-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G710",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-19",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.2.0",
+"date": "2025-12-19",
+"api": "1.4.305"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "49.1.0",
+"date": "2025-12-19",
+"api": "1.3.278"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-19",
+"api": "1.4.303"
+},
+{
+"gpu": "Adreno (TM) 732",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2025-12-19",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2025-12-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "25.99.99",
+"date": "2025-12-18",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "54.1.0",
+"date": "2025-12-18",
+"api": "1.4.305"
+},
+{
+"gpu": "Adreno (TM) 825",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2025-12-18",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2025-12-18",
+"api": "1.3.295"
+},
+{
+"gpu": "Samsung Xclipse 940",
+"vendor": "Samsung",
+"driver": "24.0.534",
+"date": "2025-12-18",
+"api": "1.3.279"
+},
+{
+"gpu": "PowerVR BXM-8-256",
+"vendor": "ImgTec",
+"driver": "6133110",
+"date": "2025-12-18",
+"api": "1.1.170"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2025-12-18",
+"api": "1.3.128"
+},
+{
+"gpu": "PowerVR D-Series DXT-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6794074",
+"date": "2025-12-18",
+"api": "1.4.303"
+},
+{
+"gpu": "PowerVR D-Series DXT-48-1536 MC1",
+"vendor": "ImgTec",
+"driver": "6794074",
+"date": "2025-12-18",
+"api": "1.4.303"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.39",
+"date": "2025-12-17",
+"api": "1.3.284"
+},
+{
+"gpu": "Turnip Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "24.3.4",
+"date": "2025-12-17",
+"api": "1.3.296"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "26.99.99",
+"date": "2025-12-16",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.59",
+"date": "2025-12-16",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.842.1",
+"date": "2025-12-15",
+"api": "1.3.351"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.45",
+"date": "2025-12-15",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.1",
+"date": "2025-12-15",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.59",
+"date": "2025-12-15",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 830",
+"vendor": "Qualcomm",
+"driver": "512.800.60",
+"date": "2025-12-14",
+"api": "1.3.284"
+},
+{
+"gpu": "MuMu GL/VK",
+"vendor": "NVIDIA",
+"driver": "591.44.0.0",
+"date": "2025-12-13",
+"api": "1.1.0"
+},
+{
+"gpu": "Turnip Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "25.3.1",
+"date": "2025-12-13",
+"api": "1.3.328"
+},
+{
+"gpu": "Adreno (TM) 735",
+"vendor": "Qualcomm",
+"driver": "512.762.39",
+"date": "2025-12-13",
+"api": "1.3.128"
+},
+{
+"gpu": "AMD Radeon Graphics (RADV PHOENIX)",
+"vendor": "AMD",
+"driver": "25.1.6",
+"date": "2025-12-13",
+"api": "1.1.311"
+}
+],
+"not": [
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.103",
+"date": "2026-12-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-12-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-12",
+"api": "1.1.177"
+},
+{
+"gpu": "Maleoon 935",
+"vendor": "Huawei Technologies",
+"driver": "318.972.3871",
+"date": "2026-12-10",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 530",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-12-09",
+"api": "1.1.87"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-12-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-12-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.444.0",
+"date": "2026-12-07",
+"api": "1.1.124"
+},
+{
+"gpu": "Adreno (TM) 540",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-12-05",
+"api": "1.1.87"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-12-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.84",
+"date": "2026-12-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-12-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-12-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-12-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-12-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-01",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-12-01",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-12-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-30",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-28",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-11-28",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.444.0",
+"date": "2026-11-27",
+"api": "1.1.124"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-27",
+"api": "1.1.177"
+},
+{
+"gpu": "Maleoon 935",
+"vendor": "Huawei Technologies",
+"driver": "597.609.1449",
+"date": "2026-11-27",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "27.0.0",
+"date": "2026-11-26",
+"api": "1.1.149"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-11-26",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-26",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-11-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-11-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-11-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.863.1",
+"date": "2026-11-23",
+"api": "1.4.295"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-22",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G76 MC4",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-11-22",
+"api": "1.1.131"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "92.132.173",
+"date": "2026-11-22",
+"api": "1.2.231"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.3",
+"date": "2026-11-22",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-22",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.800.70",
+"date": "2026-11-22",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.676.69",
+"date": "2026-11-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-21",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-21",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-11-21",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-19",
+"api": "1.1.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-18",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-17",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-15",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-15",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-15",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 530",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-11-14",
+"api": "1.1.87"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.786.0",
+"date": "2026-11-14",
+"api": "1.1.284"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-13",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-12",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-11-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-11-12",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-11-11",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-11-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 540",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-11-10",
+"api": "1.1.66"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-10",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-10",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-09",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-09",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC5",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-11-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-07",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-11-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-11-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-06",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-06",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-06",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-06",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-06",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-06",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.800.61",
+"date": "2026-11-05",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 643",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-11-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-11-04",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-11-03",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-03",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-11-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-11-01",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-11-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-11-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2026-11-01",
+"api": "1.0.66"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-11-01",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.92",
+"date": "2026-10-31",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-10-29",
+"api": "1.1.191"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.490.0",
+"date": "2026-10-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-10-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-10-28",
+"api": "1.1.108"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-10-27",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-10-27",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-10-26",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.0",
+"date": "2026-10-26",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-10-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-10-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G710 MC10",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-10-24",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-10-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-10-22",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-10-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-10-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-10-21",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.800.67",
+"date": "2026-10-21",
+"api": "1.3.284"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-10-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-10-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.863.1",
+"date": "2026-10-19",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-10-19",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-10-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.104",
+"date": "2026-10-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 955A",
+"vendor": "Huawei Technologies",
+"driver": "896.657.630",
+"date": "2026-10-16",
+"api": "1.4.309"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-10-16",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-10-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-10-13",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-10-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-10-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-10-07",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-10-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 616",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-10-03",
+"api": "1.1.87"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-10-03",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-09-28",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G715",
+"vendor": "ARM",
+"driver": "5.0.0",
+"date": "2026-09-26",
+"api": "1.3.0"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.43",
+"date": "2026-09-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 611",
+"vendor": "Qualcomm",
+"driver": "512.762.43",
+"date": "2026-09-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-23",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-09-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G710 MC10",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-18",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-09-17",
+"api": "1.3.219"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-09-16",
+"api": "1.3.309"
+},
+{
+"gpu": "Maleoon 920C",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-09-16",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-09-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 955",
+"vendor": "Huawei Technologies",
+"driver": "896.657.630",
+"date": "2026-09-12",
+"api": "1.4.309"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-09-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-09-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-09-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-03",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-09-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-31",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G71",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-08-31",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.819.1",
+"date": "2026-08-31",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-08-30",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-29",
+"api": "1.1.213"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-28",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-08-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-27",
+"api": "1.1.177"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "1005.78.2351",
+"date": "2026-08-25",
+"api": "1.2.309"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.49",
+"date": "2026-08-25",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-25",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-23",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-08-21",
+"api": "1.1.117"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-08-20",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 920C",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-08-20",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-19",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-18",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-18",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-17",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-08-17",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-08-17",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-08-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-08-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-08-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-15",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 506",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-14",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.777.0",
+"date": "2026-08-13",
+"api": "1.1.276"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-08-13",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 935F",
+"vendor": "Huawei Technologies",
+"driver": "345.444.1201",
+"date": "2026-08-12",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-08-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2026-08-12",
+"api": "1.0.66"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-12",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "92.132.173",
+"date": "2026-08-11",
+"api": "1.2.231"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-11",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-08-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.99",
+"date": "2026-08-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.0",
+"date": "2026-08-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 920C",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-08-09",
+"api": "1.3.309"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "522.567.2129",
+"date": "2026-08-08",
+"api": "1.2.275"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-08-08",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-08-06",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G710 MC10",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "92.132.173",
+"date": "2026-08-05",
+"api": "1.2.231"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-05",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-08-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-08-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-08-01",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-07-30",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-07-30",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 530",
+"vendor": "Qualcomm",
+"driver": "58.722.917",
+"date": "2026-07-29",
+"api": "1.0.31"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-29",
+"api": "1.3.219"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "740.267.1641",
+"date": "2026-07-29",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 615",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-07-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-07-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-07-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-07-29",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "740.267.1641",
+"date": "2026-07-28",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G57 MC5",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-07-28",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2026-07-28",
+"api": "1.0.74"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-07-28",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-07-27",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "1005.78.2351",
+"date": "2026-07-27",
+"api": "1.2.309"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-07-26",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-07-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-07-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Intel(R) HD Graphics 2500 (IVB GT1)",
+"vendor": "INTEL",
+"driver": "26.0.5",
+"date": "2026-07-22",
+"api": "1.3.335"
+},
+{
+"gpu": "Mali-G710 MC10",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-22",
+"api": "1.1.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-07-19",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-07-19",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-07-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-07-18",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-16",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-16",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-07-13",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2026-07-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "292.366.2691",
+"date": "2026-07-12",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-07-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-07-11",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-07-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G71",
+"vendor": "ARM",
+"driver": "16.0.0",
+"date": "2026-07-10",
+"api": "1.0.97"
+},
+{
+"gpu": "Maleoon 920A",
+"vendor": "Huawei Technologies",
+"driver": "978.89.513",
+"date": "2026-07-10",
+"api": "1.3.275"
+},
+{
+"gpu": "Maleoon 920A",
+"vendor": "Huawei Technologies",
+"driver": "978.89.513",
+"date": "2026-07-09",
+"api": "1.3.275"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-07-07",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-07-06",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-07-05",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-07-04",
+"api": "1.1.191"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-07-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-07-04",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-07-03",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-07-01",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-07-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-07-01",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-30",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-06-29",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-29",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-06-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G77",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-28",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-26",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-06-26",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-06-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-26",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-06-25",
+"api": "1.1.191"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-06-23",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-23",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-06-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.805.0",
+"date": "2026-06-22",
+"api": "1.1.295"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-22",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-06-20",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-06-20",
+"api": "1.1.117"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-17",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-06-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.96",
+"date": "2026-06-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-06-16",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 615",
+"vendor": "Qualcomm",
+"driver": "512.490.0",
+"date": "2026-06-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.103",
+"date": "2026-06-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-06-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-11",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-06-10",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-06-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-06-09",
+"api": "1.1.117"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.45",
+"date": "2026-06-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-09",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-06-08",
+"api": "1.1.97"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-06-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-06-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 935",
+"vendor": "Huawei Technologies",
+"driver": "597.609.1449",
+"date": "2026-06-07",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 615",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-06-05",
+"api": "1.1.66"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-05",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-06-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-06-01",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-30",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-30",
+"api": "1.3.219"
+},
+{
+"gpu": "Goldfish GFXStream (SwiftShader Device (LLVM 10.0.0))",
+"vendor": "Google, Inc.",
+"driver": "26.1.99",
+"date": "2026-05-29",
+"api": "1.2.0"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-29",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-05-28",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-27",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-26",
+"api": "1.1.177"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "292.366.2691",
+"date": "2026-05-26",
+"api": "1.2.275"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-05-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-24",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-23",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-05-23",
+"api": "1.1.87"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-05-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-05-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-05-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-05-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-21",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.73",
+"date": "2026-05-20",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-05-20",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 840",
+"vendor": "Qualcomm",
+"driver": "512.849.0",
+"date": "2026-05-20",
+"api": "1.3.295"
+},
+{
+"gpu": "Maleoon 935F",
+"vendor": "Huawei Technologies",
+"driver": "851.583.1303",
+"date": "2026-05-18",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-05-17",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.819.0",
+"date": "2026-05-17",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.102",
+"date": "2026-05-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-05-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-05-17",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-16",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-05-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-05-15",
+"api": "1.1.108"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-15",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-15",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-05-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.71",
+"date": "2026-05-13",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-13",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.77",
+"date": "2026-05-13",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-05-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-05-12",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-05-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.43",
+"date": "2026-05-11",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-10",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.84",
+"date": "2026-05-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G31",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-05-08",
+"api": "1.1.117"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-05-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-08",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-05-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.71",
+"date": "2026-05-07",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-07",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-07",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-05-05",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-05",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-05-04",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-05-03",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-05-03",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-03",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2026-05-03",
+"api": "1.0.74"
+},
+{
+"gpu": "Adreno (TM) 509",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-05-02",
+"api": "1.1.87"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-05-02",
+"api": "1.1.97"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-05-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-05-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-05-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G710 MC10",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-28",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-28",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.96",
+"date": "2026-04-28",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.819.1",
+"date": "2026-04-28",
+"api": "1.1.295"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "1005.78.2351",
+"date": "2026-04-27",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-26",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "16.0.0",
+"date": "2026-04-26",
+"api": "1.1.82"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2026-04-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-25",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G76 MC4",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-04-24",
+"api": "1.1.108"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-24",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.522.0",
+"date": "2026-04-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-22",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-04-22",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-21",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-20",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-04-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "931.393.1287",
+"date": "2026-04-20",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-04-20",
+"api": "1.1.117"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G71",
+"vendor": "ARM",
+"driver": "16.0.0",
+"date": "2026-04-19",
+"api": "1.0.97"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-19",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-19",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-18",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-04-18",
+"api": "1.1.191"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-17",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-16",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-16",
+"api": "1.1.97"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-15",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.99",
+"date": "2026-04-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.819.1",
+"date": "2026-04-14",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-14",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.444.0",
+"date": "2026-04-14",
+"api": "1.1.124"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-12",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-04-12",
+"api": "1.1.117"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "1010.279.708",
+"date": "2026-04-12",
+"api": "1.3.275"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-04-12",
+"api": "1.1.108"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-04-12",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-04-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "292.366.2691",
+"date": "2026-04-12",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-04-12",
+"api": "1.1.191"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-11",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-11",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-11",
+"api": "1.1.97"
+},
+{
+"gpu": "Maleoon 920C",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-04-11",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-11",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "18.0.0",
+"date": "2026-04-11",
+"api": "1.0.82"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-04-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.72",
+"date": "2026-04-11",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-11",
+"api": "1.3.213"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-04-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-04-11",
+"api": "1.1.191"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-10",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 509",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-04-10",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-10",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-04-10",
+"api": "1.1.87"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "1005.78.2351",
+"date": "2026-04-10",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-10",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-10",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.99",
+"date": "2026-04-10",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-10",
+"api": "1.1.97"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-10",
+"api": "1.1.97"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-10",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "27.0.0",
+"date": "2026-04-09",
+"api": "1.1.149"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 935",
+"vendor": "Huawei Technologies",
+"driver": "597.609.1449",
+"date": "2026-04-09",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-04-09",
+"api": "1.1.191"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "292.366.2691",
+"date": "2026-04-09",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "21.0.0",
+"date": "2026-04-09",
+"api": "1.1.117"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.99",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-04-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-04-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-04-08",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 540",
+"vendor": "Qualcomm",
+"driver": "512.555.0",
+"date": "2026-04-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-08",
+"api": "1.1.131"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "29.368.428",
+"date": "2026-04-08",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-04-08",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-08",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.91",
+"date": "2026-04-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-04-08",
+"api": "1.1.295"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-07",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "1010.279.708",
+"date": "2026-04-06",
+"api": "1.3.275"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.1",
+"date": "2026-04-06",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-06",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-04-04",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-04-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-04",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-03",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-03",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-04-03",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.614.0",
+"date": "2026-04-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-01",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-04-01",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-04-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-03-31",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-30",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "512.464.0",
+"date": "2026-03-30",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-30",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-28",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-03-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-03-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-03-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 509",
+"vendor": "Qualcomm",
+"driver": "512.490.0",
+"date": "2026-03-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 530",
+"vendor": "Qualcomm",
+"driver": "6.887.2443",
+"date": "2026-03-25",
+"api": "1.0.61"
+},
+{
+"gpu": "Mali-T880",
+"vendor": "ARM",
+"driver": "313.546.569",
+"date": "2026-03-25",
+"api": "1.0.52"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-03-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Maleoon 920C",
+"vendor": "Huawei Technologies",
+"driver": "52.227.3505",
+"date": "2026-03-24",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-03-23",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-03-23",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-23",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-03-23",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-03-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-03-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2026-03-20",
+"api": "1.0.66"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-03-20",
+"api": "1.1.108"
+},
+{
+"gpu": "Adreno (TM) 540",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-03-19",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2026-03-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 643",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-03-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-18",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.757.0",
+"date": "2026-03-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G72",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-03-16",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-03-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.73",
+"date": "2026-03-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-15",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.1",
+"date": "2026-03-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.53",
+"date": "2026-03-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G610 MC3",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-03-13",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-03-12",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-12",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-03-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.84",
+"date": "2026-03-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-03-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-03-09",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 510",
+"vendor": "Qualcomm",
+"driver": "48.568.2763",
+"date": "2026-03-07",
+"api": "1.0.61"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-03-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2026-03-05",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-03-04",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-03-04",
+"api": "1.1.108"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-03",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "27.0.0",
+"date": "2026-03-02",
+"api": "1.1.149"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-03-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-02-28",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-28",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-28",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-02-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-26",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-02-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-02-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-02-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-24",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-02-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-23",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-02-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.0",
+"date": "2026-02-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "25.1.0",
+"date": "2026-02-21",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-21",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "20.0.0",
+"date": "2026-02-20",
+"api": "1.1.108"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-02-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G77 MC9",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-20",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-02-19",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-02-19",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "512.494.0",
+"date": "2026-02-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-02-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-02-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G71",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-02-13",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.819.2",
+"date": "2026-02-13",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.579.0",
+"date": "2026-02-12",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.73",
+"date": "2026-02-12",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-02-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-11",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.0",
+"date": "2026-02-10",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-09",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-02-09",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-08",
+"api": "1.3.213"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "978.89.513",
+"date": "2026-02-08",
+"api": "1.3.275"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-02-08",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-02-07",
+"api": "1.3.213"
+},
+{
+"gpu": "Maleoon 935",
+"vendor": "Huawei Technologies",
+"driver": "949.264.384",
+"date": "2026-02-07",
+"api": "1.3.309"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-02-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-07",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-02-06",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.837.6",
+"date": "2026-02-05",
+"api": "1.1.295"
+},
+{
+"gpu": "Mali-G72 MP3",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-02-05",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-02-05",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "92.132.173",
+"date": "2026-02-04",
+"api": "1.2.231"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-02-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2026-02-04",
+"api": "1.1.87"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-02-03",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-02-02",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-02-01",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 644",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2026-02-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.2",
+"date": "2026-02-01",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G52",
+"vendor": "ARM",
+"driver": "27.0.0",
+"date": "2026-01-31",
+"api": "1.1.149"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-31",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-30",
+"api": "1.3.128"
+},
+{
+"gpu": "SwiftShader Device (LLVM 10.0.0)",
+"vendor": "Google, Inc.",
+"driver": "5.0.0",
+"date": "2026-01-30",
+"api": "1.1.0"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.72",
+"date": "2026-01-29",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-28",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-26",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-25",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-24",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.71",
+"date": "2026-01-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 611",
+"vendor": "Qualcomm",
+"driver": "512.762.34",
+"date": "2026-01-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.84",
+"date": "2026-01-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.767.0",
+"date": "2026-01-22",
+"api": "1.1.273"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-01-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-20",
+"api": "1.3.213"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-20",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-20",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 620",
+"vendor": "Qualcomm",
+"driver": "512.494.0",
+"date": "2026-01-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-01-20",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.797.0",
+"date": "2026-01-19",
+"api": "1.3.284"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-19",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.30",
+"date": "2026-01-18",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-01-17",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-01-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2026-01-17",
+"api": "1.1.191"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-17",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-01-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-16",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-16",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.762.43",
+"date": "2026-01-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 720",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-15",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.92",
+"date": "2026-01-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 512",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2026-01-14",
+"api": "1.1.66"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 660",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2026-01-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-01-14",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-12",
+"api": "1.3.128"
+},
+{
+"gpu": "Maleoon 910",
+"vendor": "Huawei Technologies",
+"driver": "292.366.2691",
+"date": "2026-01-12",
+"api": "1.2.309"
+},
+{
+"gpu": "Mali-G71",
+"vendor": "ARM",
+"driver": "16.0.0",
+"date": "2026-01-12",
+"api": "1.0.97"
+},
+{
+"gpu": "Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "512.819.0",
+"date": "2026-01-11",
+"api": "1.1.295"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "52.227.3505",
+"date": "2026-01-11",
+"api": "1.3.309"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-11",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC3",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-10",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2026-01-10",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G610 MC4",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-10",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-09",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-T830",
+"vendor": "ARM",
+"driver": "359.362.665",
+"date": "2026-01-08",
+"api": "1.0.53"
+},
+{
+"gpu": "SwiftShader Device (LLVM 10.0.0)",
+"vendor": "Google, Inc.",
+"driver": "5.0.0",
+"date": "2026-01-08",
+"api": "1.2.0"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.99",
+"date": "2026-01-07",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2026-01-07",
+"api": "1.1.131"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-06",
+"api": "1.3.219"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-06",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2026-01-04",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-03",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "18.0.0",
+"date": "2026-01-03",
+"api": "1.1.97"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2026-01-02",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.444.0",
+"date": "2026-01-02",
+"api": "1.1.124"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2026-01-02",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.84",
+"date": "2026-01-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.73",
+"date": "2026-01-01",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2026-01-01",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G715-Immortalis MC11",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2026-01-01",
+"api": "1.3.219"
+},
+{
+"gpu": "Maleoon 920",
+"vendor": "Huawei Technologies",
+"driver": "1010.279.708",
+"date": "2026-01-01",
+"api": "1.3.275"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.0",
+"date": "2026-01-01",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 725",
+"vendor": "Qualcomm",
+"driver": "512.615.100",
+"date": "2025-12-31",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2025-12-31",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-30",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 644",
+"vendor": "Qualcomm",
+"driver": "512.615.95",
+"date": "2025-12-30",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.34",
+"date": "2025-12-30",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.96",
+"date": "2025-12-29",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-29",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G51",
+"vendor": "ARM",
+"driver": "14.0.0",
+"date": "2025-12-28",
+"api": "1.0.66"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-28",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-27",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-27",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G52 MC2",
+"vendor": "ARM",
+"driver": "26.0.0",
+"date": "2025-12-27",
+"api": "1.1.131"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2025-12-26",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-26",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.805.0",
+"date": "2025-12-25",
+"api": "1.1.295"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-25",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2025-12-25",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "34.0.0",
+"date": "2025-12-24",
+"api": "1.1.191"
+},
+{
+"gpu": "Mali-G76",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2025-12-24",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-24",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-23",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2025-12-23",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.757.0",
+"date": "2025-12-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-22",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-21",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2025-12-21",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-21",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 750",
+"vendor": "Qualcomm",
+"driver": "512.786.0",
+"date": "2025-12-20",
+"api": "1.1.284"
+},
+{
+"gpu": "Adreno (TM) 610",
+"vendor": "Qualcomm",
+"driver": "512.615.91",
+"date": "2025-12-20",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G78",
+"vendor": "ARM",
+"driver": "38.0.0",
+"date": "2025-12-20",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 508",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2025-12-19",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 642L",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2025-12-19",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 618",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 613",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G610 MC6",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-18",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G77",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2025-12-18",
+"api": "1.1.213"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-18",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.762.40",
+"date": "2025-12-17",
+"api": "1.3.128"
+},
+{
+"gpu": "Mali-G68",
+"vendor": "ARM",
+"driver": "38.1.0",
+"date": "2025-12-17",
+"api": "1.3.219"
+},
+{
+"gpu": "Mali-T880",
+"vendor": "ARM",
+"driver": "28.0.0",
+"date": "2025-12-17",
+"api": "1.0.82"
+},
+{
+"gpu": "Adreno (TM) 506",
+"vendor": "Qualcomm",
+"driver": "512.490.0",
+"date": "2025-12-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 640",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 730",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-16",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 530",
+"vendor": "Qualcomm",
+"driver": "512.331.0",
+"date": "2025-12-15",
+"api": "1.1.66"
+},
+{
+"gpu": "Adreno (TM) 710",
+"vendor": "Qualcomm",
+"driver": "512.615.98",
+"date": "2025-12-15",
+"api": "1.1.128"
+},
+{
+"gpu": "Mali-G57 MC2",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-15",
+"api": "1.1.177"
+},
+{
+"gpu": "Mali-G68 MC4",
+"vendor": "ARM",
+"driver": "32.1.0",
+"date": "2025-12-14",
+"api": "1.1.177"
+},
+{
+"gpu": "Adreno (TM) 740",
+"vendor": "Qualcomm",
+"driver": "512.676.1",
+"date": "2025-12-14",
+"api": "1.3.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 650",
+"vendor": "Qualcomm",
+"driver": "512.502.0",
+"date": "2025-12-13",
+"api": "1.1.128"
+},
+{
+"gpu": "Adreno (TM) 630",
+"vendor": "Qualcomm",
+"driver": "512.415.0",
+"date": "2025-12-13",
+"api": "1.1.87"
+},
+{
+"gpu": "Adreno (TM) 619",
+"vendor": "Qualcomm",
+"driver": "512.530.0",
+"date": "2025-12-13",
+"api": "1.1.128"
+}
+]
+}

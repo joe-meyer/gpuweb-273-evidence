@@ -1,0 +1,32 @@
+AMD Radeon RX 6700 XT [Vulkan] driver: AMD proprietary driver 26.10.1 (AMD proprietary shader compiler) | SHADER_INT64: true, SPIR-V passthrough: true | 65536 threads
+operation             bits kernel                        M ops/s    G mac/s time vs spirv
+multiply               256 wgsl u32 (web-valid)         3595.958     230.14
+multiply               256 wgsl u64 (native only)       8519.601     545.25
+multiply               256 spirv carry+mulext           7503.375     480.22
+    -> wgsl u32 (web-valid) takes 2.09x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.88x the time of spirv carry+mulext
+multiply               512 wgsl u32 (web-valid)          857.762     219.59
+multiply               512 wgsl u64 (native only)       2077.654     531.88
+multiply               512 spirv carry+mulext           1817.119     465.18
+    -> wgsl u32 (web-valid) takes 2.12x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.87x the time of spirv carry+mulext
+multiply              1024 wgsl u32 (web-valid)          207.429     212.41
+multiply              1024 wgsl u64 (native only)        471.084     482.39
+multiply              1024 spirv carry+mulext            437.500     448.00
+    -> wgsl u32 (web-valid) takes 2.11x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.93x the time of spirv carry+mulext
+Montgomery multiply    256 wgsl u32 (web-valid)         1766.320     226.09
+Montgomery multiply    256 wgsl u64 (native only)       4104.754     525.41
+Montgomery multiply    256 spirv carry+mulext           3592.178     459.80
+    -> wgsl u32 (web-valid) takes 2.03x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.88x the time of spirv carry+mulext
+Montgomery multiply    512 wgsl u32 (web-valid)          419.261     214.66
+Montgomery multiply    512 wgsl u64 (native only)       1027.642     526.15
+Montgomery multiply    512 spirv carry+mulext            896.794     459.16
+    -> wgsl u32 (web-valid) takes 2.14x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.87x the time of spirv carry+mulext
+Montgomery multiply   1024 wgsl u32 (web-valid)          103.054     211.06
+Montgomery multiply   1024 wgsl u64 (native only)        234.295     479.84
+Montgomery multiply   1024 spirv carry+mulext            214.157     438.59
+    -> wgsl u32 (web-valid) takes 2.08x the time of spirv carry+mulext
+    -> wgsl u64 (native only) takes 0.91x the time of spirv carry+mulext

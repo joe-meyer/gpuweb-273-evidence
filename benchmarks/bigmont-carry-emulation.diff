@@ -1,0 +1,1106 @@
+diff --git a/crates/bigmont-core/examples/carry_bench.rs b/crates/bigmont-core/examples/carry_bench.rs
+new file mode 100644
+index 0000000..97919af
+--- /dev/null
++++ b/crates/bigmont-core/examples/carry_bench.rs
+@@ -0,0 +1,196 @@
++//! What do the missing carry and widening-multiply primitives cost in WGSL? Runs big-integer
++//! multiplication and Montgomery multiplication, one number per thread, in two forms that compute
++//! the same bits (see `carry_kernels/mod.rs`):
++//!
++//! - `u64`: 64-bit products and carries (wgpu's native-only `SHADER_INT64`; not valid in a browser),
++//! - `u32 emulation`: only `u32` operations, the high word of a product rebuilt from four 16x16
++//!   products and carries found by comparing sums (valid WGSL everywhere, including WebGPU).
++//!
++//! Every kernel is first checked against exact big-integer arithmetic on the CPU (edge cases and
++//! random operands); a kernel that fails prints no rate and the exit status is nonzero. The time of
++//! the remaining kernels uses the slope method of `scheme_compare`: a dispatch of 2 repetitions
++//! per thread is timed (best of 3), the repetitions are doubled until one dispatch takes about
++//! `--budget` seconds, and the rate is threads x (R_long - 2) / (t_long - t_short).
++//!
++//!   BIGMONT_ADAPTER=4070 cargo run --release -p bigmont-core --example carry_bench
++//!   ... -- --limbs 8,16,32 --ops mul,montmul --threads 65536 --budget 0.25
++//!   ... -- --dump-wgsl DIR     (also writes every generated kernel as DIR/<op>_<limbs>_<form>.wgsl,
++//!                               for feeding to another compiler, e.g. a browser's)
++//!
++//! "G mac/s" counts one `mac` step (x * y + t + c) as one unit: n^2 per product, 2 n^2 per Montgomery
++//! multiplication, so it is comparable across sizes and between the two operations. The ratio column
++//! is time per operation relative to the u64 form on the same device. This is one thread per number,
++//! unlike the cooperative kernels the engine uses, so it measures the cost of the primitives, not the
++//! speed of the engine.
++
++mod carry_kernels;
++
++use bigmont_core::gpu::Gpu;
++use carry_kernels::{Form, Kernel, Op, bigint_kernel, make_inputs, verify};
++
++/// Threads whose output is compared with the CPU (the first ones are the edge cases).
++const CHECK: usize = 512;
++
++fn arg<T: std::str::FromStr>(args: &[String], name: &str) -> Option<T> {
++    args.iter().position(|a| a == name).map(|i| {
++        args.get(i + 1)
++            .and_then(|v| v.parse().ok())
++            .unwrap_or_else(|| panic!("{name} needs a value"))
++    })
++}
++
++fn list<T: std::str::FromStr>(args: &[String], name: &str, default: &str) -> Vec<T> {
++    let v: String = arg(args, name).unwrap_or_else(|| default.to_string());
++    v.split(',')
++        .map(|t| {
++            t.trim()
++                .parse()
++                .unwrap_or_else(|_| panic!("bad {name} entry '{t}'"))
++        })
++        .collect()
++}
++
++fn form_tag(form: Form) -> &'static str {
++    match form {
++        Form::U64 => "u64",
++        Form::U32 => "u32",
++    }
++}
++
++fn best_of(k: &Kernel, gpu: &Gpu, reps: u32, runs: usize) -> Result<f64, String> {
++    let mut best = f64::MAX;
++    for _ in 0..runs {
++        best = best.min(k.run(gpu, reps)?);
++    }
++    Ok(best)
++}
++
++/// Operations per second per thread-repetition, by the slope method (see the module docs).
++fn rate(k: &Kernel, gpu: &Gpu, threads: u32, budget: f64) -> Result<(f64, u32, f64), String> {
++    const SHORT: u32 = 2;
++    const MAX_REPS: u32 = 1 << 16;
++    let t_short = best_of(k, gpu, SHORT, 3)?;
++    let mut reps = 8;
++    let mut t_long = best_of(k, gpu, reps, 1)?;
++    while t_long < budget && reps < MAX_REPS {
++        reps *= 2;
++        t_long = best_of(k, gpu, reps, 1)?;
++    }
++    t_long = t_long.min(best_of(k, gpu, reps, 2)?);
++    let dt = t_long - t_short;
++    if dt <= 0.0 {
++        return Err("timing too noisy: the long run was not slower than the short one".into());
++    }
++    Ok((
++        f64::from(threads) * f64::from(reps - SHORT) / dt,
++        reps,
++        t_long,
++    ))
++}
++
++fn main() {
++    // The unrolled 1,024-bit kernels are large straight-line shaders; compiling one through DX12
++    // overflowed the 1 MiB main-thread stack of a Windows process, so everything runs on a thread
++    // with a bigger stack.
++    let worker = std::thread::Builder::new()
++        .stack_size(256 << 20)
++        .spawn(run)
++        .expect("spawn");
++    if worker.join().is_err() {
++        std::process::exit(1);
++    }
++}
++
++fn run() {
++    let args: Vec<String> = std::env::args().collect();
++    let limbs: Vec<usize> = list(&args, "--limbs", "8,16,32");
++    let ops: Vec<String> = list(&args, "--ops", "mul,montmul");
++    let threads: u32 = arg(&args, "--threads").unwrap_or(1 << 16);
++    let budget: f64 = arg(&args, "--budget").unwrap_or(0.25);
++    let dump: Option<String> = arg(&args, "--dump-wgsl");
++    if let Some(dir) = &dump {
++        std::fs::create_dir_all(dir).expect("create the dump directory");
++    }
++    let gpu = Gpu::new().unwrap_or_else(|e| panic!("no adapter: {e}"));
++    println!(
++        "{} [{:?}], SHADER_INT64: {}, {threads} threads, workgroup {}",
++        gpu.info.name,
++        gpu.info.backend,
++        gpu.has_int64,
++        carry_kernels::WG
++    );
++    println!(
++        "{:<20} {:>5} {:<26} {:>9} {:>11} {:>9} {:>8}",
++        "operation", "bits", "form", "ms (long)", "M ops/s", "G mac/s", "vs u64"
++    );
++    let mut failed = false;
++    for name in &ops {
++        let op = match name.as_str() {
++            "mul" => Op::Mul,
++            "montmul" => Op::MontMul,
++            other => panic!("unknown op '{other}' (mul, montmul)"),
++        };
++        for &n in &limbs {
++            let (inp, moduli) = make_inputs(op, n, threads, 0x5eed + n as u64);
++            let mut u64_rate = None;
++            for form in Form::ALL {
++                let label = format!("{:<20} {:>5} {:<26}", op.name(), 32 * n, form.label());
++                if form.needs_int64() && !gpu.has_int64 {
++                    println!("{label} skipped (this device has no SHADER_INT64)");
++                    continue;
++                }
++                let source = bigint_kernel(form, op, n);
++                if let Some(dir) = &dump {
++                    let file = format!("{dir}/{name}_{n}_{}.wgsl", form_tag(form));
++                    std::fs::write(&file, &source).unwrap_or_else(|e| panic!("{file}: {e}"));
++                }
++                let kernel = match Kernel::new(&gpu, &source, &inp, threads, op.out_words(n)) {
++                    Ok(k) => k,
++                    Err(e) => {
++                        println!("{label} {}", e.lines().next().unwrap_or("rejected"));
++                        failed = true;
++                        continue;
++                    }
++                };
++                let checked = kernel
++                    .run(&gpu, 1)
++                    .and_then(|_| kernel.read_out(&gpu))
++                    .and_then(|out| verify(op, n, &inp, &moduli, &out, CHECK));
++                if let Err(e) = checked {
++                    println!("{label} FAILED the CPU check: {e}");
++                    failed = true;
++                    continue;
++                }
++                match rate(&kernel, &gpu, threads, budget) {
++                    Ok((ops_per_s, _reps, t_long)) => {
++                        let gmac = ops_per_s * op.macs(n) as f64 / 1e9;
++                        let rel = match (form, u64_rate) {
++                            (Form::U64, _) => {
++                                u64_rate = Some(ops_per_s);
++                                "1.00x".to_string()
++                            }
++                            (_, Some(r)) => format!("{:.2}x", r / ops_per_s),
++                            _ => "-".to_string(),
++                        };
++                        println!(
++                            "{label} {:>9.1} {:>11.3} {:>9.2} {:>8}",
++                            t_long * 1e3,
++                            ops_per_s / 1e6,
++                            gmac,
++                            rel
++                        );
++                    }
++                    Err(e) => {
++                        println!("{label} {e}");
++                        failed = true;
++                    }
++                }
++            }
++        }
++    }
++    println!();
++    println!("vs u64 = time per operation relative to the u64 form (1.00x); above 1 is slower.");
++    if failed {
++        std::process::exit(1);
++    }
++}
+diff --git a/crates/bigmont-core/examples/carry_kernels/mod.rs b/crates/bigmont-core/examples/carry_kernels/mod.rs
+new file mode 100644
+index 0000000..d7e850c
+--- /dev/null
++++ b/crates/bigmont-core/examples/carry_kernels/mod.rs
+@@ -0,0 +1,532 @@
++//! Shared by the `carry_bench` example and the `carry_emulation` test (the test includes this file
++//! with `#[path]`; Cargo does not treat `examples/<dir>/mod.rs` as an example of its own).
++//!
++//! It generates per-thread big-integer kernels in WGSL, built from two tiny primitives:
++//!
++//! - `mac(x, y, t, c)`: the multiply-accumulate-with-carry step `x * y + t + c` as a (low, high)
++//!   pair of u32. It never overflows: `(2^32 - 1)^2 + 2 (2^32 - 1) = 2^64 - 1`.
++//! - `adc(x, y)`: the add-with-carry step `x + y` as a (sum, carry) pair.
++//!
++//! Every GPU and every shader IR that WGSL is translated to (SPIR-V, DXIL, MSL) has these as one
++//! instruction or two, but WGSL itself can only express them in one of two ways, so there are two
++//! [`Form`]s of each primitive:
++//!
++//! - [`Form::U64`] uses `u64` arithmetic. It needs wgpu's native-only `SHADER_INT64` feature, which
++//!   WebGPU does not have, so it cannot run in a browser.
++//! - [`Form::U32`] uses only `u32` arithmetic, so it is valid WGSL everywhere: the high word of a
++//!   32x32 product is rebuilt from four 16x16 products and every carry is recovered by comparing
++//!   a sum with one of its operands.
++//!
++//! The two forms compute bit-identical results; what differs is how many instructions it takes. On
++//! top of the primitives, [`bigint_kernel`] unrolls an `n`-limb schoolbook multiplication
++//! ([`Op::Mul`], a full `2n`-limb product) and an `n`-limb Montgomery multiplication ([`Op::MontMul`],
++//! CIOS, the same word-by-word structure as the engine's kernels, but one number per thread).
++
++#![allow(dead_code)]
++
++use bigmont_core::gpu::Gpu;
++use bigmont_oracle::{XorShift64, neg_inv_u32, pack_u32_limbs, random_below, random_bits};
++use num_bigint::BigUint;
++use num_traits::One;
++use std::fmt::Write as _;
++use std::time::Instant;
++
++/// Threads per workgroup in every generated kernel.
++pub const WG: u32 = 64;
++
++/// How the carry and widening-multiply primitives are written in WGSL.
++#[derive(Clone, Copy, Debug, PartialEq, Eq)]
++pub enum Form {
++    /// `u64` arithmetic (native only: needs `wgpu::Features::SHADER_INT64`).
++    U64,
++    /// `u32` arithmetic only (valid WGSL on every backend, including browsers).
++    U32,
++}
++
++impl Form {
++    pub const ALL: [Form; 2] = [Form::U64, Form::U32];
++
++    pub fn label(self) -> &'static str {
++        match self {
++            Form::U64 => "u64 (native only)",
++            Form::U32 => "u32 emulation (web-valid)",
++        }
++    }
++
++    pub fn needs_int64(self) -> bool {
++        self == Form::U64
++    }
++
++    /// WGSL source of `mac` and `adc` in this form.
++    pub fn helpers(self) -> &'static str {
++        match self {
++            Form::U64 => {
++                "\
++// (low, high) of x * y + t + c. At most (2^32-1)^2 + 2 (2^32-1) = 2^64 - 1, so it never overflows.
++fn mac(x: u32, y: u32, t: u32, c: u32) -> vec2<u32> {
++    let p = u64(x) * u64(y) + u64(t) + u64(c);
++    return vec2<u32>(u32(p), u32(p >> 32u));
++}
++// (sum, carry) of x + y.
++fn adc(x: u32, y: u32) -> vec2<u32> {
++    let s = u64(x) + u64(y);
++    return vec2<u32>(u32(s), u32(s >> 32u));
++}
++"
++            }
++            Form::U32 => {
++                "\
++// (low, high) of x * y + t + c, from u32 operations only.
++fn mac(x: u32, y: u32, t: u32, c: u32) -> vec2<u32> {
++    // x = xh 2^16 + xl and y = yh 2^16 + yl, so x*y = hh 2^32 + (lh + hl) 2^16 + ll.
++    let xl = x & 0xffffu;
++    let xh = x >> 16u;
++    let yl = y & 0xffffu;
++    let yh = y >> 16u;
++    let ll = xl * yl;
++    let lh = xl * yh;
++    let hl = xh * yl;
++    let hh = xh * yh;
++    // The middle column (ll >> 16) + low halves of lh and hl is below 3 * 2^16; its overflow past
++    // bit 16 is the carry into the high word.
++    let mid = (ll >> 16u) + (lh & 0xffffu) + (hl & 0xffffu);
++    var hi = hh + (lh >> 16u) + (hl >> 16u) + (mid >> 16u);
++    // The low word is the wrapping product. Each addition below can wrap; a wrap is detected by the
++    // sum being smaller than an operand, and counts 1 in the high word. The total never exceeds
++    // 2^64 - 1, so the high word does not overflow.
++    let lo = x * y;
++    let lo1 = lo + t;
++    hi += select(0u, 1u, lo1 < lo);
++    let lo2 = lo1 + c;
++    hi += select(0u, 1u, lo2 < lo1);
++    return vec2<u32>(lo2, hi);
++}
++// (sum, carry) of x + y.
++fn adc(x: u32, y: u32) -> vec2<u32> {
++    let s = x + y;
++    return vec2<u32>(s, select(0u, 1u, s < x));
++}
++"
++            }
++        }
++    }
++}
++
++/// Which big-integer operation a kernel computes.
++#[derive(Clone, Copy, Debug, PartialEq, Eq)]
++pub enum Op {
++    /// `p = a * b`, a full `2n`-limb product (any `a`, `b`).
++    Mul,
++    /// `r = (a b + m n) / 2^(32 n)` with `m = -a b n^-1 mod 2^(32 n)`: Montgomery multiplication
++    /// without the final conditional subtraction, so `r` is in `[0, 2n)` (`n` odd, `a`, `b` < `n`
++    /// and `n` below `2^(32 limbs - 4)`).
++    MontMul,
++}
++
++impl Op {
++    pub fn name(self) -> &'static str {
++        match self {
++            Op::Mul => "multiply",
++            Op::MontMul => "Montgomery multiply",
++        }
++    }
++
++    /// u32 words of input per thread.
++    pub fn in_words(self, n: usize) -> usize {
++        match self {
++            Op::Mul => 2 * n,
++            Op::MontMul => 3 * n + 1,
++        }
++    }
++
++    /// u32 words of output per thread.
++    pub fn out_words(self, n: usize) -> usize {
++        match self {
++            Op::Mul => 2 * n,
++            Op::MontMul => n,
++        }
++    }
++
++    /// Number of `mac` steps one operation takes (`n^2` for the product, `2 n^2` for Montgomery).
++    pub fn macs(self, n: usize) -> usize {
++        match self {
++            Op::Mul => n * n,
++            Op::MontMul => 2 * n * n,
++        }
++    }
++}
++
++const BINDINGS: &str = "\
++@group(0) @binding(0) var<uniform> params: vec4<u32>;               // x = threads, y = repetitions
++@group(0) @binding(1) var<storage, read> inp: array<u32>;
++@group(0) @binding(2) var<storage, read_write> out: array<u32>;
++";
++
++/// WGSL for one operation on `n` limbs per thread, repeated `params.y` times (see [`Kernel::run`]).
++///
++/// Each repetition feeds its result back into the left operand (`a ^= p` for the product, `a = r` for
++/// the Montgomery product), so the compiler cannot hoist or merge repetitions. With one repetition the
++/// output is exactly `a * b` (or the Montgomery product), which is what the tests and the benchmark's
++/// check compare against the CPU.
++pub fn bigint_kernel(form: Form, op: Op, n: usize) -> String {
++    assert!(n >= 2, "at least two limbs");
++    let mut s = String::new();
++    let _ = writeln!(
++        s,
++        "// {} on {n} 32-bit limbs per thread, {}.",
++        op.name(),
++        form.label()
++    );
++    s.push_str(BINDINGS);
++    s.push_str(form.helpers());
++    let _ = writeln!(s, "const STRIDE: u32 = {}u;", op.in_words(n));
++    let _ = writeln!(s, "const OUT: u32 = {}u;", op.out_words(n));
++    let _ = writeln!(s, "@compute @workgroup_size({WG})");
++    s.push_str("fn main(@builtin(global_invocation_id) gid: vec3<u32>) {\n");
++    s.push_str("    let tid = gid.x;\n    if (tid >= params.x) { return; }\n");
++    s.push_str("    let base = tid * STRIDE;\n");
++    for i in 0..n {
++        let _ = writeln!(s, "    var a{i} = inp[base + {i}u];");
++    }
++    for i in 0..n {
++        let _ = writeln!(s, "    let b{i} = inp[base + {}u];", n + i);
++    }
++    let width = match op {
++        Op::Mul => 2 * n,
++        Op::MontMul => {
++            for i in 0..n {
++                let _ = writeln!(s, "    let n{i} = inp[base + {}u];", 2 * n + i);
++            }
++            let _ = writeln!(s, "    let ninv = inp[base + {}u];", 3 * n);
++            n + 2
++        }
++    };
++    for k in 0..width {
++        let _ = writeln!(s, "    var t{k} = 0u;");
++    }
++    s.push_str("    for (var rep = 0u; rep < params.y; rep++) {\n");
++    for k in 0..width {
++        let _ = writeln!(s, "        t{k} = 0u;");
++    }
++    match op {
++        Op::Mul => {
++            // Operand scanning: row i adds a_i * b into t at offset i; the row's final carry is a
++            // fresh limb (nothing has reached t[i + n] yet).
++            for i in 0..n {
++                let _ = writeln!(s, "        {{ var c = 0u;");
++                for j in 0..n {
++                    let _ = writeln!(
++                        s,
++                        "          {{ let r = mac(a{i}, b{j}, t{}, c); t{} = r.x; c = r.y; }}",
++                        i + j,
++                        i + j
++                    );
++                }
++                let _ = writeln!(s, "          t{} = c; }}", i + n);
++            }
++            for i in 0..n {
++                let _ = writeln!(s, "        a{i} = a{i} ^ t{i};");
++            }
++        }
++        Op::MontMul => {
++            // CIOS: for each limb b_i, t += a * b_i, then t = (t + m n) / 2^32 with m = t0 * ninv.
++            for i in 0..n {
++                let _ = writeln!(s, "        {{ var c = 0u;");
++                for j in 0..n {
++                    let _ = writeln!(
++                        s,
++                        "          {{ let r = mac(a{j}, b{i}, t{j}, c); t{j} = r.x; c = r.y; }}"
++                    );
++                }
++                let _ = writeln!(
++                    s,
++                    "          {{ let q = adc(t{n}, c); t{n} = q.x; t{} = q.y; }}",
++                    n + 1
++                );
++                let _ = writeln!(s, "          let m = t0 * ninv;");
++                // Limb 0 of t + m n is zero by the choice of m; only its carry survives.
++                let _ = writeln!(s, "          {{ let r = mac(m, n0, t0, 0u); c = r.y; }}");
++                for j in 1..n {
++                    let _ = writeln!(
++                        s,
++                        "          {{ let r = mac(m, n{j}, t{j}, c); t{} = r.x; c = r.y; }}",
++                        j - 1
++                    );
++                }
++                let _ = writeln!(
++                    s,
++                    "          {{ let q = adc(t{n}, c); t{} = q.x; t{n} = t{} + q.y; }} }}",
++                    n - 1,
++                    n + 1
++                );
++            }
++            for i in 0..n {
++                let _ = writeln!(s, "        a{i} = t{i};");
++            }
++        }
++    }
++    s.push_str("    }\n");
++    // Stored after the loop. For Mul this is the product of the last repetition's operands; for
++    // MontMul the new `a` (the last result).
++    match op {
++        Op::Mul => {
++            for k in 0..2 * n {
++                let _ = writeln!(s, "    out[tid * OUT + {k}u] = t{k};");
++            }
++        }
++        Op::MontMul => {
++            for k in 0..n {
++                let _ = writeln!(s, "    out[tid * OUT + {k}u] = a{k};");
++            }
++        }
++    }
++    s.push_str("}\n");
++    s
++}
++
++/// WGSL that runs `mac` and `adc` once per thread on four u32 inputs `x y t c` (words `4 tid ..`):
++/// the output is `mac.lo, mac.hi, adc(x, t).sum, adc(x, t).carry`.
++pub fn primitive_kernel(form: Form) -> String {
++    format!(
++        "{BINDINGS}{}\
++@compute @workgroup_size({WG})
++fn main(@builtin(global_invocation_id) gid: vec3<u32>) {{
++    let tid = gid.x;
++    if (tid >= params.x) {{ return; }}
++    let i = tid * 4u;
++    let m = mac(inp[i], inp[i + 1u], inp[i + 2u], inp[i + 3u]);
++    let s = adc(inp[i], inp[i + 2u]);
++    out[i] = m.x;
++    out[i + 1u] = m.y;
++    out[i + 2u] = s.x;
++    out[i + 3u] = s.y;
++}}
++",
++        form.helpers()
++    )
++}
++
++/// Reference `mac` and `adc` on the CPU: `(lo, hi, sum, carry)` for `x y t c`.
++pub fn primitive_reference(x: u32, y: u32, t: u32, c: u32) -> [u32; 4] {
++    let p = u64::from(x) * u64::from(y) + u64::from(t) + u64::from(c);
++    let s = u64::from(x) + u64::from(t);
++    [p as u32, (p >> 32) as u32, s as u32, (s >> 32) as u32]
++}
++
++/// Inputs for `threads` operations, as the kernel reads them. The first threads are edge cases (all
++/// ones, zeros, one, a modulus of all ones below the top four bits, operands `n - 1` and `n - 2`,
++/// and a single high bit); the rest are random. Montgomery moduli are odd with the top four bits
++/// clear. Returns the packed words and, for Montgomery, each thread's modulus.
++pub fn make_inputs(op: Op, n: usize, threads: u32, seed: u64) -> (Vec<u32>, Vec<BigUint>) {
++    let bits = 32 * n as u32;
++    let mut rng = XorShift64::new(seed);
++    let mut words = Vec::with_capacity(op.in_words(n) * threads as usize);
++    let mut moduli = Vec::new();
++    let full = (BigUint::one() << bits) - 1u32;
++    let top = BigUint::one() << (bits - 1);
++    for t in 0..threads {
++        match op {
++            Op::Mul => {
++                let (a, b) = match t {
++                    0 => (full.clone(), full.clone()),
++                    1 => (BigUint::from(0u32), full.clone()),
++                    2 => (BigUint::one(), full.clone()),
++                    3 => (top.clone(), top.clone()),
++                    4 => (full.clone(), BigUint::one()),
++                    _ => (random_bits(&mut rng, bits), random_bits(&mut rng, bits)),
++                };
++                words.extend(pack_u32_limbs(&a, n));
++                words.extend(pack_u32_limbs(&b, n));
++            }
++            Op::MontMul => {
++                // n below 2^(bits - 4), odd; R = 2^bits > 16 n.
++                let modulus = match t {
++                    0 | 1 => (BigUint::one() << (bits - 4)) - 1u32,
++                    2 => (BigUint::one() << (bits - 5)) + 1u32,
++                    _ => random_bits(&mut rng, bits - 4) | BigUint::one(),
++                };
++                let (a, b) = match t {
++                    0 => (&modulus - 1u32, &modulus - 1u32),
++                    1 => (BigUint::from(0u32), &modulus - 1u32),
++                    2 => (BigUint::one(), &modulus - 2u32),
++                    _ => (
++                        random_below(&mut rng, &modulus),
++                        random_below(&mut rng, &modulus),
++                    ),
++                };
++                words.extend(pack_u32_limbs(&a, n));
++                words.extend(pack_u32_limbs(&b, n));
++                words.extend(pack_u32_limbs(&modulus, n));
++                words.push(neg_inv_u32(&modulus));
++                moduli.push(modulus);
++            }
++        }
++    }
++    (words, moduli)
++}
++
++/// Checks the first `check` threads' output of one repetition against exact big-integer
++/// arithmetic. Returns a description of the first mismatch.
++pub fn verify(
++    op: Op,
++    n: usize,
++    inp: &[u32],
++    moduli: &[BigUint],
++    out: &[u32],
++    check: usize,
++) -> Result<(), String> {
++    let (is, os) = (op.in_words(n), op.out_words(n));
++    for t in 0..check {
++        let a = BigUint::new(inp[t * is..t * is + n].to_vec());
++        let b = BigUint::new(inp[t * is + n..t * is + 2 * n].to_vec());
++        let got = BigUint::new(out[t * os..(t + 1) * os].to_vec());
++        match op {
++            Op::Mul => {
++                if got != &a * &b {
++                    return Err(format!("thread {t}: product mismatch (a={a:x}, b={b:x})"));
++                }
++            }
++            Op::MontMul => {
++                let modulus = &moduli[t];
++                // r = (a b + m n) / R with m = -a b n^-1 mod R, computed independently of the
++                // kernel with big integers: r is the unique value in [0, 2n) congruent to a b R^-1.
++                let r_bits = 32 * n as u32;
++                let r = BigUint::one() << r_bits;
++                let ninv = bigmont_oracle::inv_mod_pow2(modulus, r_bits);
++                let ab = &a * &b;
++                let m = (&r - ((&ab * &ninv) % &r)) % &r;
++                let want = (ab + m * modulus) >> r_bits;
++                if got != want {
++                    return Err(format!(
++                        "thread {t}: Montgomery mismatch (a={a:x}, b={b:x})"
++                    ));
++                }
++            }
++        }
++    }
++    Ok(())
++}
++
++/// A compiled kernel with its buffers, bound to one [`Gpu`].
++pub struct Kernel {
++    pipeline: wgpu::ComputePipeline,
++    bind_group: wgpu::BindGroup,
++    params: wgpu::Buffer,
++    out: wgpu::Buffer,
++    staging: wgpu::Buffer,
++    threads: u32,
++    out_bytes: u64,
++}
++
++impl Kernel {
++    /// Compiles `source` and uploads `inp` (read as `array<u32>` at binding 1). The output buffer
++    /// holds `out_words` u32 words per thread. A shader the device rejects is an `Err`, not a panic.
++    pub fn new(
++        gpu: &Gpu,
++        source: &str,
++        inp: &[u32],
++        threads: u32,
++        out_words: usize,
++    ) -> Result<Kernel, String> {
++        let device = &gpu.device;
++        let scope = device.push_error_scope(wgpu::ErrorFilter::Validation);
++        let module = device.create_shader_module(wgpu::ShaderModuleDescriptor {
++            label: Some("carry"),
++            source: wgpu::ShaderSource::Wgsl(source.into()),
++        });
++        let pipeline = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
++            label: Some("carry"),
++            layout: None,
++            module: &module,
++            entry_point: Some("main"),
++            compilation_options: Default::default(),
++            cache: None,
++        });
++        if let Some(e) = pollster::block_on(scope.pop()) {
++            return Err(format!("shader rejected: {e}"));
++        }
++        let buffer = |size: u64, usage: wgpu::BufferUsages| {
++            device.create_buffer(&wgpu::BufferDescriptor {
++                label: None,
++                size,
++                usage,
++                mapped_at_creation: false,
++            })
++        };
++        let out_bytes = 4 * out_words as u64 * u64::from(threads);
++        let params = buffer(
++            16,
++            wgpu::BufferUsages::UNIFORM | wgpu::BufferUsages::COPY_DST,
++        );
++        let inp_buf = buffer(
++            4 * inp.len() as u64,
++            wgpu::BufferUsages::STORAGE | wgpu::BufferUsages::COPY_DST,
++        );
++        let out = buffer(
++            out_bytes,
++            wgpu::BufferUsages::STORAGE | wgpu::BufferUsages::COPY_SRC,
++        );
++        let staging = buffer(
++            out_bytes,
++            wgpu::BufferUsages::MAP_READ | wgpu::BufferUsages::COPY_DST,
++        );
++        gpu.queue
++            .write_buffer(&inp_buf, 0, bytemuck::cast_slice(inp));
++        let bind_group = device.create_bind_group(&wgpu::BindGroupDescriptor {
++            label: None,
++            layout: &pipeline.get_bind_group_layout(0),
++            entries: &[
++                wgpu::BindGroupEntry {
++                    binding: 0,
++                    resource: params.as_entire_binding(),
++                },
++                wgpu::BindGroupEntry {
++                    binding: 1,
++                    resource: inp_buf.as_entire_binding(),
++                },
++                wgpu::BindGroupEntry {
++                    binding: 2,
++                    resource: out.as_entire_binding(),
++                },
++            ],
++        });
++        Ok(Kernel {
++            pipeline,
++            bind_group,
++            params,
++            out,
++            staging,
++            threads,
++            out_bytes,
++        })
++    }
++
++    /// Runs the kernel with `reps` repetitions per thread and returns the seconds from submit until
++    /// the GPU is idle.
++    pub fn run(&self, gpu: &Gpu, reps: u32) -> Result<f64, String> {
++        gpu.queue.write_buffer(
++            &self.params,
++            0,
++            bytemuck::cast_slice(&[self.threads, reps, 0, 0]),
++        );
++        let mut enc = gpu.device.create_command_encoder(&Default::default());
++        {
++            let mut pass = enc.begin_compute_pass(&Default::default());
++            pass.set_pipeline(&self.pipeline);
++            pass.set_bind_group(0, &self.bind_group, &[]);
++            pass.dispatch_workgroups(self.threads.div_ceil(WG), 1, 1);
++        }
++        let start = Instant::now();
++        gpu.queue.submit([enc.finish()]);
++        gpu.wait()?;
++        Ok(start.elapsed().as_secs_f64())
++    }
++
++    /// The output buffer as u32 words.
++    pub fn read_out(&self, gpu: &Gpu) -> Result<Vec<u32>, String> {
++        let mut enc = gpu.device.create_command_encoder(&Default::default());
++        enc.copy_buffer_to_buffer(&self.out, 0, &self.staging, 0, self.out_bytes);
++        gpu.queue.submit([enc.finish()]);
++        gpu.read_back(&self.staging, self.out_bytes)
++    }
++}
+diff --git a/crates/bigmont-core/tests/carry_emulation.rs b/crates/bigmont-core/tests/carry_emulation.rs
+new file mode 100644
+index 0000000..61e0b90
+--- /dev/null
++++ b/crates/bigmont-core/tests/carry_emulation.rs
+@@ -0,0 +1,218 @@
++//! Why WGSL needs add-with-carry and an extended multiply, as a test script.
++//!
++//! Without them a 32-bit-limb big-integer kernel has two options: `u64` arithmetic (native wgpu only,
++//! `SHADER_INT64`, not valid in a browser) or an emulation in plain `u32` operations (valid
++//! everywhere). These tests show that
++//!
++//! 1. the `u32` emulation is bit-exact, so it is a correct fallback for the web (`primitives_*`,
++//!    `bigint_*`: run on whatever adapter is selected, no `SHADER_INT64` needed for the emulation),
++//! 2. it takes several times as many operations as the `u64` form for the same work
++//!    (`emulation_needs_many_more_operations`: a static count on the compiled IR, no GPU needed), and
++//!    the `carry_bench` example measures what that costs in time.
++//!
++//! GPU parts are strict like the other GPU tests (`BIGMONT_ALLOW_SKIP=1` turns a missing adapter, or a
++//! missing `SHADER_INT64` for the `u64` form, into a loud skip).
++#[path = "../examples/carry_kernels/mod.rs"]
++mod carry_kernels;
++mod common;
++
++use bigmont_core::gpu::Gpu;
++use carry_kernels::{
++    Form, Kernel, Op, bigint_kernel, make_inputs, primitive_kernel, primitive_reference, verify,
++};
++
++fn open() -> Option<Gpu> {
++    match Gpu::new() {
++        Ok(g) => {
++            eprintln!("adapter: {} ({:?})", g.info.name, g.info.backend);
++            Some(g)
++        }
++        Err(e) => {
++            common::skip(format!("carry_emulation: no adapter: {e}"));
++            None
++        }
++    }
++}
++
++/// Whether `form` can run on `gpu`; a missing `SHADER_INT64` is a (strict) skip.
++fn usable(gpu: &Gpu, form: Form, what: &str) -> bool {
++    if form.needs_int64() && !gpu.has_int64 {
++        common::skip(format!(
++            "{what}: the u64 form needs SHADER_INT64, which {} lacks",
++            gpu.info.name
++        ));
++        return false;
++    }
++    true
++}
++
++/// Inputs that exercise every carry path of `mac` and `adc`: all combinations of limb values at the
++/// edges of the range, then random words.
++fn primitive_inputs() -> Vec<[u32; 4]> {
++    let edge = [
++        0u32,
++        1,
++        2,
++        0xffff,
++        0x1_0000,
++        0x7fff_ffff,
++        0x8000_0000,
++        0x8000_0001,
++        0xffff_0000,
++        0xffff_fffe,
++        0xffff_ffff,
++    ];
++    let mut v = Vec::new();
++    for &x in &edge {
++        for &y in &edge {
++            for &t in &edge {
++                for &c in &edge {
++                    v.push([x, y, t, c]);
++                }
++            }
++        }
++    }
++    let mut rng = bigmont_oracle::XorShift64::new(0xca77);
++    for _ in 0..20_000 {
++        let w = rng.next_u64();
++        let w2 = rng.next_u64();
++        v.push([w as u32, (w >> 32) as u32, w2 as u32, (w2 >> 32) as u32]);
++    }
++    v
++}
++
++fn check_primitives(form: Form) {
++    let Some(gpu) = open() else { return };
++    if !usable(&gpu, form, "primitives") {
++        return;
++    }
++    let cases = primitive_inputs();
++    let words: Vec<u32> = cases.iter().flatten().copied().collect();
++    let threads = cases.len() as u32;
++    let kernel = Kernel::new(&gpu, &primitive_kernel(form), &words, threads, 4)
++        .unwrap_or_else(|e| panic!("{form:?}: {e}"));
++    kernel.run(&gpu, 1).expect("run");
++    let out = kernel.read_out(&gpu).expect("read back");
++    for (i, case) in cases.iter().enumerate() {
++        let [x, y, t, c] = *case;
++        let want = primitive_reference(x, y, t, c);
++        assert_eq!(
++            out[4 * i..4 * i + 4],
++            want,
++            "{form:?}: mac({x:#x}, {y:#x}, {t:#x}, {c:#x}) and adc({x:#x}, {t:#x}) as [lo, hi, sum, carry]"
++        );
++    }
++    eprintln!("{form:?}: {} primitive cases match", cases.len());
++}
++
++#[test]
++fn primitives_u32_emulation_is_exact() {
++    check_primitives(Form::U32);
++}
++
++#[test]
++fn primitives_u64_form_is_exact() {
++    check_primitives(Form::U64);
++}
++
++fn check_bigint(form: Form, op: Op, n: usize) {
++    let Some(gpu) = open() else { return };
++    if !usable(&gpu, form, "bigint") {
++        return;
++    }
++    let threads = 256u32;
++    let (inp, moduli) = make_inputs(op, n, threads, 0xb16 + n as u64);
++    let kernel = Kernel::new(
++        &gpu,
++        &bigint_kernel(form, op, n),
++        &inp,
++        threads,
++        op.out_words(n),
++    )
++    .unwrap_or_else(|e| panic!("{form:?} {op:?} {n} limbs: {e}"));
++    kernel.run(&gpu, 1).expect("run");
++    let out = kernel.read_out(&gpu).expect("read back");
++    verify(op, n, &inp, &moduli, &out, threads as usize)
++        .unwrap_or_else(|e| panic!("{form:?} {op:?} {n} limbs: {e}"));
++    eprintln!("{form:?} {op:?} {n} limbs: {threads} operations match exact arithmetic");
++}
++
++#[test]
++fn bigint_multiply_u32_emulation() {
++    for n in [2, 8, 16] {
++        check_bigint(Form::U32, Op::Mul, n);
++    }
++}
++
++#[test]
++fn bigint_montgomery_u32_emulation() {
++    for n in [2, 8, 16] {
++        check_bigint(Form::U32, Op::MontMul, n);
++    }
++}
++
++#[test]
++fn bigint_multiply_u64_form() {
++    for n in [2, 8, 16] {
++        check_bigint(Form::U64, Op::Mul, n);
++    }
++}
++
++#[test]
++fn bigint_montgomery_u64_form() {
++    for n in [2, 8, 16] {
++        check_bigint(Form::U64, Op::MontMul, n);
++    }
++}
++
++/// Counts the arithmetic in `mac` on naga's IR (no GPU, no validation: the `u64` form needs a
++/// capability the validator is not given here, and the front end alone is enough to count).
++/// Returns `(multiplies, other binary operations, selects)`. Width conversions (`u64(x)`, `u32(p)`)
++/// are not counted: they are register moves, not instructions, on every GPU.
++fn ops_in_mac(form: Form) -> (usize, usize, usize) {
++    let source = format!(
++        "{}
++@compute @workgroup_size(1) fn main() {{ let r = mac(1u, 2u, 3u, 4u); _ = r; }}",
++        form.helpers()
++    );
++    let module = naga::front::wgsl::parse_str(&source)
++        .unwrap_or_else(|e| panic!("{form:?}: {}", e.emit_to_string(&source)));
++    let (_, mac) = module
++        .functions
++        .iter()
++        .find(|(_, f)| f.name.as_deref() == Some("mac"))
++        .expect("mac function");
++    let (mut multiplies, mut other, mut selects) = (0, 0, 0);
++    for (_, e) in mac.expressions.iter() {
++        match e {
++            naga::Expression::Binary { op, .. } if *op == naga::BinaryOperator::Multiply => {
++                multiplies += 1;
++            }
++            naga::Expression::Binary { .. } => other += 1,
++            naga::Expression::Select { .. } => selects += 1,
++            _ => {}
++        }
++    }
++    (multiplies, other, selects)
++}
++
++/// The same work, with and without a native wide product: one `x * y + t + c` step is one 64-bit
++/// multiply-add where `u64` exists, and several multiplies plus many other operations where it does
++/// not. This is the static part of the argument; the `carry_bench` example measures the time.
++#[test]
++fn emulation_needs_many_more_operations() {
++    let (m64, o64, s64) = ops_in_mac(Form::U64);
++    let (m32, o32, s32) = ops_in_mac(Form::U32);
++    eprintln!("mac, u64 form: {m64} multiplies, {o64} other binary operations, {s64} selects");
++    eprintln!("mac, u32 emulation: {m32} multiplies, {o32} other binary operations, {s32} selects");
++    assert_eq!(m64, 1, "the u64 form multiplies once");
++    assert_eq!(
++        m32, 5,
++        "the emulation needs four 16x16 products plus the low word"
++    );
++    let (t64, t32) = (m64 + o64 + s64, m32 + o32 + s32);
++    assert!(
++        t32 >= 4 * t64,
++        "expected the emulation to need at least 4x the operations ({t32} vs {t64})"
++    );
++}
+diff --git a/docs/results/2026-11-27-carry-emulation-cost.md b/docs/results/2026-11-27-carry-emulation-cost.md
+new file mode 100644
+index 0000000..ba8afbf
+--- /dev/null
++++ b/docs/results/2026-11-27-carry-emulation-cost.md
+@@ -0,0 +1,136 @@
++# What the missing carry and widening-multiply primitives cost in WGSL (2026-11-27)
++
++Refs #3 (and #1). Tool: `crates/bigmont-core/examples/carry_bench.rs`, kernels from
++`crates/bigmont-core/examples/carry_kernels/mod.rs`, checks in `crates/bigmont-core/tests/carry_emulation.rs`.
++
++## Question
++
++WGSL (trunk of gpuweb/gpuweb as of 2026-11-26) has no add-with-carry, no extended multiply and no
++64-bit integer type. Our 32-bit-limb scheme works around that with `u64` arithmetic, which is wgpu's
++native-only `SHADER_INT64` and does not exist in a browser. The only way to write a 32-bit-limb
++kernel that is valid on the web is to rebuild the carries and the high word of every product from
++`u32` operations. How much does that cost, on the hardware we have?
++
++## Method
++
++One thread multiplies (or Montgomery-multiplies, CIOS, no final subtraction) two `n`-limb numbers
++and repeats it with the result fed back, so nothing can be hoisted. Two forms of the one primitive
++that everything is built from, `x * y + t + c` as a (low, high) pair, compute the same bits:
++
++- **u64**: `u64(x) * u64(y) + u64(t) + u64(c)`; native only (`SHADER_INT64`).
++- **u32 emulation**: four 16x16 products for the high word, the wrapping `x * y` for the low word,
++  and each carry found by comparing a sum with an operand. Valid WGSL everywhere.
++
++Before any timing, every kernel is checked against exact big-integer arithmetic on the CPU (edge
++cases first: all ones, zero, one, `n - 1`, the all-ones modulus; then random operands). A kernel that
++fails prints no rate. Rates use the slope method of `scheme_compare` (dispatch of 2 repetitions per
++thread, then doubled until one dispatch takes about 0.25 s, rate = threads x (R_long - 2) /
++(t_long - t_short)), 65,536 threads, workgroup 64, best of 3 for the short run. "G mac/s" counts one
++`x * y + t + c` step as one unit (n^2 per product, 2 n^2 per Montgomery multiplication).
++
++```
++BIGMONT_ADAPTER=<substring> BIGMONT_BACKEND=Vulkan cargo run --release -p bigmont-core --example carry_bench
++cargo test -p bigmont-core --test carry_emulation -- --test-threads=1
++```
++
++## Results
++
++Ratio = time per operation of the u32 emulation divided by the u64 form on the same device (above 1
++is slower). Rates in G mac/s as `u64 / u32 emulation`.
++
++| | RTX 4070 Laptop (Vulkan) | RX 6700 XT (Vulkan) | RX 6700 XT (DX12, DXC) | Radeon 780M (Vulkan) |
++|---|---|---|---|---|
++| multiply 256 bit | 1392 / 484 = **2.88x** | 546 / 230 = **2.37x** | 548 / 225 = **2.44x** | 166 / 90 = **1.85x** |
++| multiply 512 bit | 1529 / 463 = **3.30x** | 533 / 220 = **2.42x** | 540 / 224 = **2.41x** | 166 / 91 = **1.83x** |
++| multiply 1024 bit | 1535 / 203 = **7.56x** | 486 / 214 = **2.27x** | 517 / 219 = **2.36x** | 165 / 87 = **1.90x** |
++| Montgomery 256 bit | 1507 / 425 = **3.54x** | 527 / 226 = **2.33x** | 518 / 219 = **2.37x** | 166 / 88 = **1.88x** |
++| Montgomery 512 bit | 1483 / 285 = **5.20x** | 527 / 216 = **2.44x** | 524 / 211 = **2.49x** | 166 / 88 = **1.89x** |
++| Montgomery 1024 bit | 1508 / 204 = **7.38x** | 483 / 211 = **2.29x** | 512 / 210 = **2.44x** | 168 / 78 = **2.17x** |
++
++Setups: RTX 4070 Laptop, NVIDIA 580.178.04, Ubuntu 26.04, Vulkan. RX 6700 XT, Windows 11, driver
++32.0.21045.16010, Vulkan and DX12 (DXC is needed for `SHADER_INT64` on DX12). Radeon 780M, Mesa
++26.0.8 (RADV), Ubuntu 26.04, Vulkan. wgpu is the repo's pinned trunk commit. The RTX 4070 was run
++twice; the second run agrees with the first to within 2% at every size (ratios 2.86 to 7.70). The
++RX 6700 XT's Vulkan and DX12 runs agree to within 4%. Everything else is a single run.
++
++**In a browser** (the u32 emulation only, since the u64 form cannot exist there): the same WGSL
++generated by the example, run through a small throwaway WebGPU page in Chromium 156.0.8078.100
++(Windows 11, on the RX 6700 XT, adapter reported as vendor amd / rdna-2) passes the BigInt check and
++runs at 225 / 222 / 219 G mac/s for the 256 / 512 / 1024-bit products and 218 / 211 G mac/s for the
++256 / 512-bit Montgomery multiplications, within about 4% of the same card's native Vulkan
++emulation row above. The 1024-bit Montgomery kernel did **not** run in the browser: the device was
++lost ("A valid external Instance reference no longer exists", reason unknown) on both attempts. The
++same kernel compiles and runs natively on Vulkan and DX12. We did not look into why. The page is not
++part of this change.
++
++**Static count** (`emulation_needs_many_more_operations`, on naga's IR, no GPU): one `mac` is 1
++multiply + 3 other arithmetic operations in the u64 form, and 5 multiplies + 21 other operations +
++2 selects in the u32 emulation. Width conversions (`u64(x)`, `u32(p)`) are not counted: they are
++register moves.
++
++## What it shows
++
++- Rebuilding carries and the high word from `u32` operations is slower than the `u64` form on every
++  device and size measured: 1.8x to 2.5x at every size on the Radeon 780M and the RX 6700 XT, and
++  2.9x to 7.7x on the RTX 4070.
++- On the RTX 4070 the gap grows with size, to 7.4x to 7.7x at 1,024 bits. We do not know why (it
++  looks like a cliff in the emulation's rate, 463 to 203 G mac/s from 512 to 1024 bits, while the
++  u64 form stays at about 1,500). Register pressure is the first suspect; we did not check.
++- The emulation is correct (bit-exact with exact arithmetic on four adapters, including a software
++  one) and it runs in a browser, so a web-valid 32-bit scheme exists. It is just slow, so this is
++  an argument for the missing primitives, not for the emulation being unusable.
++
++## What it does not show
++
++- **Not the engine's speed.** One thread per number, no subgroup cooperation, nothing like the
++  cooperative kernels in `limb32.rs`. It measures the cost of the primitive, and what a 32-bit
++  scheme on the web would pay if the engine's inner loop were rewritten with it. We did not do that
++  rewrite, and the 13-bit scheme (which needs neither) remains the web path.
++- **The u64 form stands in for a native extended multiply; it is not one.** WGSL cannot express
++  `OpUMulExtended` / `OpIAddCarry` (or MSL's `mulhi`) at all, so the real ceiling is not measured.
++  The 2.4x to 7.7x here is the gap to what the compiler makes of `u64` arithmetic, which on NVIDIA
++  and AMD is a hardware multiply-add with a wide result; it may differ from the gap to a dedicated
++  extended-multiply instruction.
++- **One emulation.** Ours is the straightforward one. A cleverer one (fewer partial products, or
++  deferring carries so fewer comparisons are needed) might narrow the gap. We have not tried.
++- **Vendors not tested:** Intel, Apple, and every driver other than the three above. Metal in
++  particular lacks 64-bit integer math on some hardware (see below), so the u64 form may not even
++  run there.
++- Single runs except where stated; no profiler counters or disassembly (this does not answer the
++  "what do the compilers emit" half of #3).
++
++## Why the web has no 64-bit integers (what we found, and what we did not)
++
++Read from gpuweb/gpuweb at `a07208d` (2026-11-26) and its issues:
++
++- The spec says "WGSL does not have a concrete 64-bit integer type", and
++  `proposals/atomic-64-min-max.md` says there are "no near term plans" for one. The only 64-bit
++  thing in WGSL is `atomic<vec2<u32>>` for min/max, a surrogate that avoids the type.
++- [gpuweb#273](https://github.com/gpuweb/gpuweb/issues/273) (integer widths other than 32) has been
++  open since 2019: "For MVP we decided to use only 32-bit integers. After MVP, reconsider". In
++  September 2026 a WGSL contributor wrote that what is needed first is an investigation into which
++  backend platforms support which widths and through which extensions, then a proposal, then a CTS
++  and implementations, before the spec can change. No such investigation is linked.
++- Hardware reach: in [gpuweb#5152](https://github.com/gpuweb/gpuweb/issues/5152) a commenter
++  notes that 64-bit integer math is not supported by the Mac2 Metal feature sets. wgpu's own
++  `SHADER_INT64` is documented as supported on Vulkan, on DX12 only with DXC, and on Metal with
++  MSL 2.3 or later, and is native only.
++- For carries and extended multiplies specifically,
++  [gpuweb#1565](https://github.com/gpuweb/gpuweb/issues/1565) has been open since 2021 and was
++  marked post-V1 in January 2022. The minutes record the blocker at the time: SPIR-V
++  (`OpIAddCarry`, `OpUMulExtended`) and MSL (`mulhi`) have these, DXIL has a high multiply, but HLSL
++  did not, and the group said it would only add what HLSL supports. ANGLE already polyfills them.
++
++We did not find a statement of a technical reason that rules 64-bit integers out: what we found is
++an unscheduled post-MVP item with a stated investigation that has not been done, plus an optional
++hardware feature that WebGPU's baseline-portability model would have to expose as a feature flag
++(as it does for `shader-f16`). That last part is our reading, not a quote.
++
++## What a proposal would need (not filed)
++
++Per #3, any outreach is the maintainers' decision and nothing has been sent. Material for one: the
++primitive in question is `(lo, hi) = x * y + t + c` and `(sum, carry) = x + y` on `u32`, whose
++building blocks exist as built-in operations in SPIR-V (`OpIAddCarry`, `OpUMulExtended`), MSL
++(`mulhi`) and GLSL (`uaddCarry`, `umulExtended`), and which we can only emulate in WGSL at 1.8x to
++7.7x the cost; the measurements above; and the test file, which is a
++conformance-style check that an implementation's results equal exact arithmetic on edge cases.

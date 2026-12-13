@@ -1,0 +1,29 @@
+=== CUDA (615.71.09):
+NVIDIA GeForce RTX 4070 Laptop GPU, sm_89
+ 256-bit u64 mul-add       23290.627 M ops/s   1490.60 G mac/s
+ 256-bit ptx carry chain   24757.852 M ops/s   1584.50 G mac/s
+ 512-bit u64 mul-add        6618.600 M ops/s   1694.36 G mac/s
+ 512-bit ptx carry chain    6353.191 M ops/s   1626.42 G mac/s
+1024-bit u64 mul-add        1587.948 M ops/s   1626.06 G mac/s
+1024-bit ptx carry chain    1520.040 M ops/s   1556.52 G mac/s
+=== Vulkan (615.71.09):
+NVIDIA GeForce RTX 4070 Laptop GPU [Vulkan] driver: NVIDIA 615.71.09 | SHADER_INT64: true, SPIR-V passthrough: true | 65536 threads
+operation             bits kernel                        M ops/s    G mac/s time vs spirv
+multiply               256 wgsl u32 (web-valid)         7185.152     459.85
+multiply               256 wgsl u64 (native only)      22858.738    1462.96
+multiply               256 spirv carry+mulext          12320.031     788.48
+multiply               256 spv glsl-mulext             12205.183     781.13
+multiply               256 spv glsl-u64                23430.756    1499.57
+multiply               256 spv naga-u64                22476.511    1438.50
+multiply               512 wgsl u32 (web-valid)         1636.737     419.00
+multiply               512 wgsl u64 (native only)       5992.353    1534.04
+multiply               512 spirv carry+mulext           3020.407     773.22
+multiply               512 spv glsl-mulext              2932.096     750.62
+multiply               512 spv glsl-u64                 5922.570    1516.18
+multiply               512 spv naga-u64                 5785.688    1481.14
+multiply              1024 wgsl u32 (web-valid)          195.275     199.96
+multiply              1024 wgsl u64 (native only)       1499.018    1534.99
+multiply              1024 spirv carry+mulext            680.243     696.57
+multiply              1024 spv glsl-mulext               219.742     225.02
+multiply              1024 spv glsl-u64                  221.632     226.95
+multiply              1024 spv naga-u64                 1493.279    1529.12

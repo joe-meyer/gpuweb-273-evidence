@@ -1,0 +1,105 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>carry bench (WebGPU, u32 emulation)</title>
+<pre id="out">running...</pre>
+<script>
+const out = document.getElementById("out");
+const log = (s) => { out.textContent += "\n" + s; };
+const OPS = { mul: { inW: n => 2 * n, outW: n => 2 * n, macs: n => n * n },
+              montmul: { inW: n => 3 * n + 1, outW: n => n, macs: n => 2 * n * n } };
+
+// xorshift RNG for reproducible inputs
+let st = 0x9e3779b9n;
+const rnd32 = () => { st ^= (st << 13n) & 0xffffffffffffffffn; st ^= st >> 7n; st ^= (st << 17n) & 0xffffffffffffffffn; return Number(st & 0xffffffffn); };
+const rndBig = (bits) => { let v = 0n; for (let i = 0; i < Math.ceil(bits / 32); i++) v |= BigInt(rnd32()) << BigInt(32 * i); return v & ((1n << BigInt(bits)) - 1n); };
+const limbs = (x, n) => Array.from({ length: n }, (_, i) => Number((x >> BigInt(32 * i)) & 0xffffffffn));
+const unlimb = (w, off, n) => { let v = 0n; for (let i = 0; i < n; i++) v |= BigInt(w[off + i]) << BigInt(32 * i); return v; };
+const inv32 = (n0) => { let inv = n0; for (let i = 0; i < 4; i++) inv = Math.imul(inv, (2 - Math.imul(n0, inv)) | 0); return (-inv) >>> 0; };
+
+function makeInputs(op, n, threads) {
+  const W = OPS[op].inW(n), w = new Uint32Array(W * threads), moduli = [];
+  const bits = 32 * n;
+  for (let t = 0; t < threads; t++) {
+    let a, b, m = null;
+    if (op === "mul") {
+      if (t === 0) { a = b = (1n << BigInt(bits)) - 1n; } else { a = rndBig(bits); b = rndBig(bits); }
+    } else {
+      m = (t === 0 ? (1n << BigInt(bits - 4)) - 1n : rndBig(bits - 4)) | 1n;
+      a = t === 0 ? m - 1n : rndBig(bits + 64) % m; b = t === 0 ? m - 1n : rndBig(bits + 64) % m;
+    }
+    w.set(limbs(a, n), t * W); w.set(limbs(b, n), t * W + n);
+    if (m !== null) { w.set(limbs(m, n), t * W + 2 * n); w[t * W + 3 * n] = inv32(Number(m & 0xffffffffn)); moduli.push(m); }
+  }
+  return { w, moduli };
+}
+
+function verify(op, n, inp, moduli, outw, check) {
+  const W = OPS[op].inW(n), O = OPS[op].outW(n), bits = BigInt(32 * n), R = 1n << bits;
+  const egcd = (a, m) => { let [r0, r1, s0, s1] = [a, m, 1n, 0n]; while (r1) { const q = r0 / r1; [r0, r1] = [r1, r0 - q * r1]; [s0, s1] = [s1, s0 - q * s1]; } return ((s0 % m) + m) % m; };
+  for (let t = 0; t < check; t++) {
+    const a = unlimb(inp, t * W, n), b = unlimb(inp, t * W + n, n), got = unlimb(outw, t * O, O);
+    let want;
+    if (op === "mul") want = a * b;
+    else { const mod = moduli[t]; const ninv = egcd(mod, R); const ab = a * b; const m = (R - (ab * ninv) % R) % R; want = (ab + m * mod) >> bits; }
+    if (got !== want) return `thread ${t} mismatch`;
+  }
+  return null;
+}
+
+async function bench(device, op, n, threads) {
+  const src = await (await fetch(`k/${op}_${n}_u32.wgsl`)).text();
+  const label = `${op} ${32 * n} bits u32 emulation (WebGPU)`;
+  const module = device.createShaderModule({ code: src });
+  const info = await module.getCompilationInfo();
+  const errs = info.messages.filter(m => m.type === "error");
+  if (errs.length) { log(`${label}: compile error: ${errs[0].message}`); return; }
+  const pipeline = device.createComputePipeline({ layout: "auto", compute: { module, entryPoint: "main" } });
+  const { w, moduli } = makeInputs(op, n, threads);
+  const mk = (size, usage) => device.createBuffer({ size, usage });
+  const params = mk(16, GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST);
+  const inp = mk(w.byteLength, GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST);
+  const outBytes = 4 * OPS[op].outW(n) * threads;
+  const outb = mk(outBytes, GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC);
+  const stage = mk(outBytes, GPUBufferUsage.MAP_READ | GPUBufferUsage.COPY_DST);
+  device.queue.writeBuffer(inp, 0, w);
+  const bind = device.createBindGroup({ layout: pipeline.getBindGroupLayout(0), entries: [{ binding: 0, resource: { buffer: params } }, { binding: 1, resource: { buffer: inp } }, { binding: 2, resource: { buffer: outb } }] });
+  const run = async (reps, copy) => {
+    device.queue.writeBuffer(params, 0, new Uint32Array([threads, reps, 0, 0]));
+    const enc = device.createCommandEncoder();
+    const pass = enc.beginComputePass(); pass.setPipeline(pipeline); pass.setBindGroup(0, bind); pass.dispatchWorkgroups(Math.ceil(threads / 64)); pass.end();
+    if (copy) enc.copyBufferToBuffer(outb, 0, stage, 0, outBytes);
+    const t0 = performance.now(); device.queue.submit([enc.finish()]); await device.queue.onSubmittedWorkDone(); return (performance.now() - t0) / 1000;
+  };
+  await run(1, true);
+  await stage.mapAsync(GPUMapMode.READ);
+  const res = new Uint32Array(stage.getMappedRange().slice(0)); stage.unmap();
+  const bad = verify(op, n, w, moduli, res, 256);
+  if (bad) { log(`${label}: FAILED the BigInt check: ${bad}`); return; }
+  const best = async (reps, k) => { let b = 1e9; for (let i = 0; i < k; i++) b = Math.min(b, await run(reps, false)); return b; };
+  const tShort = await best(2, 3);
+  let reps = 8, tLong = await best(reps, 1);
+  while (tLong < 0.25 && reps < 65536) { reps *= 2; tLong = await best(reps, 1); }
+  tLong = Math.min(tLong, await best(reps, 2));
+  const opsPerS = threads * (reps - 2) / (tLong - tShort);
+  log(`${label.padEnd(44)} ${(opsPerS / 1e6).toFixed(3).padStart(10)} M ops/s ${(opsPerS * OPS[op].macs(n) / 1e9).toFixed(2).padStart(8)} G mac/s   (check OK, long run ${(tLong * 1e3).toFixed(0)} ms)`);
+}
+
+(async () => {
+  out.textContent = "";
+  if (!navigator.gpu) { log("no navigator.gpu: WebGPU unavailable in this browser"); window.DONE = true; return; }
+  const adapter = await navigator.gpu.requestAdapter({ powerPreference: "high-performance" });
+  if (!adapter) { log("no adapter"); window.DONE = true; return; }
+  const ai = adapter.info || {};
+  log(`UA: ${navigator.userAgent}`);
+  log(`adapter: vendor=${ai.vendor} architecture=${ai.architecture} device=${ai.device} description=${ai.description}`);
+  log(`features include shader-int64? ${adapter.features.has("shader-int64")}  (WebGPU defines no such feature: ${[...adapter.features].filter(f => /64/.test(f)).join(",") || "none matching /64/"})`);
+  const device = await adapter.requestDevice();
+  device.lost.then(i => log(`DEVICE LOST: reason=${i.reason} message=${i.message}`));
+  device.onuncapturederror = (e) => log(`uncaptured error: ${e.error.message}`);
+  const q = new URLSearchParams(location.search);
+  const threads = Number(q.get("threads") || 65536);
+  const only = q.get("only"); for (const op of ["mul", "montmul"]) for (const n of [8, 16, 32]) { if (only && only !== `${op}:${n}`) continue; try { await bench(device, op, n, threads); } catch (e) { log(`${op} ${n}: ${e}`); } }
+  log("done");
+  window.DONE = true;
+})();
+</script>

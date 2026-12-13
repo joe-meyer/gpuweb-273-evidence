@@ -1,0 +1,7 @@
+NVIDIA GeForce RTX 4070 Laptop GPU, sm_89
+ 256-bit u64 mul-add       42708.756 M ops/s   2733.36 G mac/s
+ 256-bit ptx carry chain   24927.200 M ops/s   1595.34 G mac/s
+ 512-bit u64 mul-add       11461.972 M ops/s   2934.26 G mac/s
+ 512-bit ptx carry chain    6470.020 M ops/s   1656.33 G mac/s
+1024-bit u64 mul-add        2763.066 M ops/s   2829.38 G mac/s
+1024-bit ptx carry chain    1528.555 M ops/s   1565.24 G mac/s

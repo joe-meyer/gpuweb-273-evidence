@@ -1,0 +1,27 @@
+NVIDIA GeForce RTX 4070 Laptop GPU, sm_89
+ 256-bit u64 mul-add       23290.369 M ops/s   1490.58 G mac/s
+ 256-bit ptx carry chain   24786.196 M ops/s   1586.32 G mac/s
+ 512-bit u64 mul-add        6618.579 M ops/s   1694.36 G mac/s
+ 512-bit ptx carry chain    6337.816 M ops/s   1622.48 G mac/s
+1024-bit u64 mul-add        1581.334 M ops/s   1619.29 G mac/s
+1024-bit ptx carry chain    1521.385 M ops/s   1557.90 G mac/s
+NVIDIA GeForce RTX 4070 Laptop GPU [Vulkan] driver: NVIDIA 580.178.04 | SHADER_INT64: true, SPIR-V passthrough: true | 65536 threads
+operation             bits kernel                        M ops/s    G mac/s time vs spirv
+multiply               256 wgsl u32 (web-valid)         7226.155     462.47
+multiply               256 wgsl u64 (native only)      22070.655    1412.52
+multiply               256 spirv carry+mulext          11932.512     763.68
+multiply               256 spv glsl-mulext             11833.132     757.32
+multiply               256 spv glsl-u64                22056.995    1411.65
+multiply               256 spv naga-u64                22042.790    1410.74
+multiply               512 wgsl u32 (web-valid)         1749.145     447.78
+multiply               512 wgsl u64 (native only)       5888.451    1507.44
+multiply               512 spirv carry+mulext           2927.427     749.42
+multiply               512 spv glsl-mulext              2931.304     750.41
+multiply               512 spv glsl-u64                 5805.750    1486.27
+multiply               512 spv naga-u64                 5750.366    1472.09
+multiply              1024 wgsl u32 (web-valid)          194.892     199.57
+multiply              1024 wgsl u64 (native only)       1490.795    1526.57
+multiply              1024 spirv carry+mulext            629.831     644.95
+multiply              1024 spv glsl-mulext               219.499     224.77
+multiply              1024 spv glsl-u64                  218.736     223.99
+multiply              1024 spv naga-u64                 1485.690    1521.35
